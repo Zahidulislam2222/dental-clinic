@@ -8,7 +8,7 @@ import toast from 'react-hot-toast';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
-  Award, Users, Star, TrendingUp,
+  Star, Globe,
   CircleDot, Activity, GitBranch, Sparkles, Zap, Scissors,
   Monitor, Shield, Heart,
   CalendarPlus, ClipboardCheck, FileText, CheckCircle,
@@ -66,17 +66,14 @@ const services = [
 
 const whyChooseUs = [
   { icon: Monitor, title: 'State-of-the-Art Technology', titleBn: 'আধুনিকতম প্রযুক্তি', desc: 'Digital X-rays, 3D imaging, laser systems, and sterilized instruments.', descBn: 'ডিজিটাল এক্স-রে, ৩ডি ইমেজিং, লেজার সিস্টেম।' },
-  { icon: Shield, title: 'Painless Surgery Guarantee', titleBn: 'ব্যথাহীন সার্জারি গ্যারান্টি', desc: 'Advanced anesthesia ensures you feel zero pain during any procedure.', descBn: 'উন্নত অ্যানেসথেসিয়া নিশ্চিত করে শূন্য ব্যথা।' },
+  { icon: Shield, title: 'Comfort First', titleBn: 'আরাম সবার আগে', desc: 'Numbing, breaks and a stop signal are agreed before a treatment starts.', descBn: 'চিকিৎসা শুরুর আগেই অবশ করা, বিরতি ও থামার সংকেত ঠিক করা হয়।' },
   { icon: Heart, title: 'Affordable Premium Care', titleBn: 'সাশ্রয়ী প্রিমিয়াম যত্ন', desc: 'World-class treatments at prices that respect your budget.', descBn: 'বিশ্বমানের চিকিৎসা আপনার বাজেটের প্রতি সম্মান রেখে।' },
 ];
 
 const youtubeVideos = [
-  { id: 'R8E-k3Anb24', title: 'Introduce Everyday Dental Surgery & Implant Center', titleBn: 'এভরিডে ডেন্টাল সার্জারি ও ইমপ্লান্ট সেন্টার পরিচিতি', patient: 'Dr. Arman Hossain' },
-  { id: '_Sk86HFAXpI', title: 'Dental Filling in 20 Minutes — Patient Feedback', titleBn: 'দাঁতের ফিলিং মাত্র ২০ মিনিটে — রুগীর ফিডব্যাক', patient: 'Patient Review' },
-  { id: 'rmtp5V5VTLA', title: 'Root Canal Treatment (RCT)', titleBn: 'রুট ক্যানেল ট্রিটমেন্ট (RCT)', patient: 'Dr. Arman Hossain' },
-  { id: 'uT2EOK6_7fc', title: 'Wisdom Tooth Removal', titleBn: 'আক্কেল দাঁত অপসারণ', patient: 'Surgical Procedure' },
-  { id: 'CRe5gC76KpU', title: 'Is Scaling Harmful for Teeth?', titleBn: 'স্কেলিং করলে দাঁতের ক্ষতি হবে কি না?', patient: 'Dr. Arman Hossain' },
-  { id: 'f_lQIod_LwU', title: 'Patient Feedback — Tooth Pain Solution', titleBn: 'রোগীর ফিডব্যাক — দাঁতে ব্যাথার সমাধান', patient: 'Patient Review' },
+  { id: 'rmtp5V5VTLA', title: 'Root Canal Treatment (RCT)', titleBn: 'রুট ক্যানেল ট্রিটমেন্ট (RCT)', patient: 'YouTube' },
+  { id: 'uT2EOK6_7fc', title: 'Wisdom Tooth Removal', titleBn: 'আক্কেল দাঁত অপসারণ', patient: 'YouTube' },
+  { id: 'CRe5gC76KpU', title: 'Is Scaling Harmful for Teeth?', titleBn: 'স্কেলিং করলে দাঁতের ক্ষতি হবে কি না?', patient: 'YouTube' },
 ];
 
 const steps = [
@@ -90,15 +87,15 @@ const scrollStorySections = [
   {
     icon: Stethoscope,
     tag: { en: 'Precision Care', bn: 'নির্ভুল যত্ন' },
-    title: { en: 'Every Treatment Backed by 15+ Years of Expertise', bn: '১৫+ বছরের দক্ষতায় প্রতিটি চিকিৎসা সমর্থিত' },
+    title: { en: 'Every Treatment Explained Step by Step', bn: 'প্রতিটি চিকিৎসা ধাপে ধাপে বোঝানো' },
     description: {
-      en: 'Our team of specialists brings over a decade of hands-on experience in implantology, orthodontics, and oral surgery. From your first consultation to the final follow-up, every step is guided by evidence-based protocols and genuine care for your comfort.',
-      bn: 'আমাদের বিশেষজ্ঞ দল ইমপ্লান্টোলজি, অর্থোডন্টিক্স এবং ওরাল সার্জারিতে এক দশকেরও বেশি অভিজ্ঞতা নিয়ে এসেছে। প্রথম পরামর্শ থেকে চূড়ান্ত ফলো-আপ পর্যন্ত প্রতিটি পদক্ষেপ প্রমাণ-ভিত্তিক প্রটোকল দ্বারা পরিচালিত।',
+      en: 'Each treatment page shows what happens, how long it takes and what it costs, from the first visit to the last check. Nothing has to be asked twice on the phone.',
+      bn: 'প্রতিটি চিকিৎসার পাতায় প্রথম ভিজিট থেকে শেষ চেকআপ পর্যন্ত কী হয়, কত সময় লাগে আর কত খরচ হয়, সব লেখা আছে।',
     },
     highlights: [
-      { en: 'Board-Certified Specialists', bn: 'বোর্ড-প্রত্যয়িত বিশেষজ্ঞ' },
-      { en: '10,000+ Successful Cases', bn: '১০,০০০+ সফল কেস' },
-      { en: 'International Training', bn: 'আন্তর্জাতিক প্রশিক্ষণ' },
+      { en: 'What Happens and When', bn: 'কখন কী হবে' },
+      { en: 'Cost Before You Book', bn: 'বুকিংয়ের আগে খরচ' },
+      { en: 'Aftercare in Writing', bn: 'লিখিত পরবর্তী যত্ন' },
     ],
   },
   {
@@ -251,17 +248,17 @@ const HomePage = () => {
   const videoGridRef = useStaggerReveal({ stagger: 0.1, y: 50 });
 
   /* ── Hero words ── */
-  const heroWordsEn = ["Dhaka's", 'Most', 'Trusted', 'Dental', 'Surgeon'];
-  const heroWordsBn = ['ঢাকার', 'সবচেয়ে', 'বিশ্বস্ত', 'ডেন্টাল', 'সার্জন'];
+  const heroWordsEn = ['Dental', 'Care,', 'Clearly', 'Explained'];
+  const heroWordsBn = ['দাঁতের', 'চিকিৎসা,', 'সহজ', 'ভাষায়'];
   const heroWords = t({ en: heroWordsEn, bn: heroWordsBn });
 
   return (
     <PageTransition>
       <Helmet>
         <title>Everyday Dental Surgery & Implant Center | Dr. Arman Hossain — Dhaka</title>
-        <meta name="description" content="Dhaka's most trusted dental surgeon. 15+ years of painless dental care — implants, root canals, braces, whitening & more. Book your appointment today." />
+        <meta name="description" content="Implants, root canals, braces and whitening, explained step by step in English and Bangla, with prices shown before booking. Sample clinic site." />
         <meta property="og:title" content="Everyday Dental Surgery & Implant Center | Dr. Arman Hossain" />
-        <meta property="og:description" content="Dhaka's most trusted dental surgeon. 15+ years of painless dental care — implants, root canals, braces, whitening & more." />
+        <meta property="og:description" content="Implants, root canals, braces and whitening, explained step by step in English and Bangla, with prices shown before booking." />
         <meta property="og:type" content="website" />
       </Helmet>
       {/* ═══════════════════════════════════════════
@@ -291,7 +288,7 @@ const HomePage = () => {
                 className="inline-flex items-center gap-2 bg-teal/10 text-teal px-5 py-2 rounded-full text-sm font-semibold mb-8 border border-teal/20 backdrop-blur-sm"
               >
                 <span className="w-2 h-2 bg-teal rounded-full animate-pulse" />
-                {t({ en: '#1 Dental Surgeon in Dhaka', bn: 'ঢাকার ১ নম্বর ডেন্টাল সার্জন' })}
+                {t({ en: 'Implants, Root Canals and Braces', bn: 'ইমপ্ল্যান্ট, রুট ক্যানাল ও ব্রেসেস' })}
               </motion.div>
 
               {/* Hero headline — GSAP animated words */}
@@ -303,7 +300,7 @@ const HomePage = () => {
                 {heroWords.map((word, i) => (
                   <span key={i} className="inline-block overflow-hidden mr-3">
                     <span
-                      className={`hero-word inline-block ${word === 'Trusted' || word === 'বিশ্বস্ত' ? 'text-teal' : ''}`}
+                      className={`hero-word inline-block ${word === 'Clearly' || word === 'সহজ' ? 'text-teal' : ''}`}
                       style={{ willChange: 'transform, opacity' }}
                     >
                       {word}
@@ -315,8 +312,8 @@ const HomePage = () => {
               {/* Subtitle */}
               <p ref={heroSubRef} className="text-gray text-lg md:text-xl mb-10 max-w-lg leading-relaxed">
                 {t({
-                  en: 'Dr. Arman Hossain (Rafi) — BDS, FCPS | Oral & Maxillofacial Surgery | 15+ Years of Painless Care',
-                  bn: 'ডা. আরমান হোসেন (রফি) — বিডিএস, এফসিপিএস | ওরাল ও ম্যাক্সিলোফেসিয়াল সার্জারি | ১৫+ বছরের ব্যথাহীন যত্ন',
+                  en: 'See what happens in each treatment, how long it takes and what it costs, before you book.',
+                  bn: 'প্রতিটি চিকিৎসায় কী হয়, কত সময় লাগে আর কত খরচ হয়, বুকিংয়ের আগেই দেখুন।',
                 })}
               </p>
 
@@ -348,13 +345,13 @@ const HomePage = () => {
                 className="flex items-center gap-6 text-sm text-gray"
               >
                 <span className="flex items-center gap-2">
-                  <CheckCircle size={16} className="text-teal" /> {t({ en: '10,000+ Patients', bn: '১০,০০০+ রোগী' })}
+                  <CheckCircle size={16} className="text-teal" /> {t({ en: 'Prices before booking', bn: 'বুকিংয়ের আগে মূল্য' })}
                 </span>
                 <span className="flex items-center gap-2">
-                  <Star size={16} className="text-gold fill-gold" /> {t({ en: '4.9/5 Rating', bn: '৪.৯/৫ রেটিং' })}
+                  <CheckCircle size={16} className="text-teal" /> {t({ en: 'English and Bangla', bn: 'বাংলা ও ইংরেজি' })}
                 </span>
                 <span className="flex items-center gap-2">
-                  <Shield size={16} className="text-teal" /> {t({ en: '15+ Years', bn: '১৫+ বছর' })}
+                  <Shield size={16} className="text-teal" /> {t({ en: 'Made for phones', bn: 'ফোনের জন্য তৈরি' })}
                 </span>
               </motion.div>
             </div>
@@ -393,7 +390,7 @@ const HomePage = () => {
                   <span className="w-8 h-8 bg-teal/20 rounded-full flex items-center justify-center">
                     <CheckCircle size={16} className="text-teal" />
                   </span>
-                  {t({ en: 'Verified Expert', bn: 'যাচাইকৃত বিশেষজ্ঞ' })}
+                  {t({ en: 'Clear Steps', bn: 'স্পষ্ট ধাপ' })}
                 </motion.div>
 
                 <motion.div
@@ -401,8 +398,8 @@ const HomePage = () => {
                   transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
                   className="absolute top-1/3 -right-8 glass-badge rounded-2xl px-4 py-3 text-sm font-semibold text-navy flex items-center gap-2 shadow-lg"
                 >
-                  <span className="w-8 h-8 bg-gold/20 rounded-full flex items-center justify-center text-sm">🏆</span>
-                  {t({ en: '#1 in Dhaka', bn: 'ঢাকায় ১ নম্বর' })}
+                  <span className="w-8 h-8 bg-gold/20 rounded-full flex items-center justify-center text-sm font-bold">৳</span>
+                  {t({ en: 'Prices Shown', bn: 'মূল্য দেখানো' })}
                 </motion.div>
 
                 <motion.div
@@ -413,7 +410,7 @@ const HomePage = () => {
                   <span className="w-8 h-8 bg-teal/20 rounded-full flex items-center justify-center">
                     <Shield size={16} className="text-teal" />
                   </span>
-                  {t({ en: 'Painless Surgery', bn: 'ব্যথাহীন সার্জারি' })}
+                  {t({ en: 'Comfort First', bn: 'আরাম সবার আগে' })}
                 </motion.div>
               </div>
             </div>
@@ -433,10 +430,10 @@ const HomePage = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
             {[
-              { end: 15, suffix: '+', label: t({ en: 'Years Experience', bn: 'বছরের অভিজ্ঞতা' }), icon: Award },
-              { end: 10000, suffix: '+', label: t({ en: 'Patients Treated', bn: 'রোগী চিকিৎসিত' }), icon: Users },
-              { end: 49, suffix: '/5', label: t({ en: 'Patient Rating', bn: 'রোগীদের রেটিং' }), icon: Star, decimal: true },
-              { end: 98, suffix: '%', label: t({ en: 'Success Rate', bn: 'সফলতার হার' }), icon: TrendingUp },
+              { end: 14, suffix: '', label: t({ en: 'Treatments Explained', bn: 'চিকিৎসার ব্যাখ্যা' }), icon: Stethoscope },
+              { end: 26, suffix: '', label: t({ en: 'Prices Listed', bn: 'মূল্য তালিকায়' }), icon: FileText },
+              { end: 14, suffix: '', label: t({ en: 'Questions Answered', bn: 'প্রশ্নের উত্তর' }), icon: CheckCircle },
+              { end: 2, suffix: '', label: t({ en: 'Languages', bn: 'ভাষা' }), icon: Globe },
             ].map((stat, i) => {
               const Icon = stat.icon;
               return (
@@ -646,10 +643,10 @@ const HomePage = () => {
       <section className="py-20 md:py-28 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            title="What Our Patients Say"
-            titleBn="আমাদের রোগীরা যা বলেন"
-            subtitle="Real stories from real patients who trust us with their smiles."
-            subtitleBn="যে রোগীরা তাদের হাসির জন্য আমাদের বিশ্বাস করেন তাদের সত্য গল্প।"
+            title="How Reviews Look Here"
+            titleBn="এখানে রিভিউ যেমন দেখায়"
+            subtitle="Sample reviews with invented names. A clinic puts the words of its own patients here."
+            subtitleBn="নমুনা রিভিউ, নামগুলো বানানো। ক্লিনিক এখানে নিজের রোগীদের কথা দেবে।"
           />
 
           <div className="relative max-w-3xl mx-auto">
@@ -711,8 +708,8 @@ const HomePage = () => {
           <SectionHeading
             title="See the Difference"
             titleBn="পার্থক্য দেখুন"
-            subtitle="Drag the slider to compare before and after results."
-            subtitleBn="আগের এবং পরের ফলাফল তুলনা করতে স্লাইডারটি টেনে নিন।"
+            subtitle="Drag the slider to compare. These two are stock photos."
+            subtitleBn="তুলনা করতে স্লাইডারটি টানুন। ছবি দুটি স্টক ফটো।"
           />
 
           <motion.div
@@ -784,16 +781,16 @@ const HomePage = () => {
                 <h2 className="font-heading text-3xl md:text-5xl font-bold text-white mb-5 leading-tight">
                   {t({ en: 'Precision Dentistry,', bn: 'নির্ভুল দন্তচিকিৎসা,' })}
                   <br />
-                  <span className="text-gradient">{t({ en: 'Trusted Results', bn: 'বিশ্বস্ত ফলাফল' })}</span>
+                  <span className="text-gradient">{t({ en: 'Clear Answers', bn: 'স্পষ্ট উত্তর' })}</span>
                 </h2>
                 <p className="text-gray-400 text-lg mb-8 max-w-lg">
                   {t({
-                    en: '15+ years of pioneering painless procedures with world-class technology. Every smile is crafted with care.',
-                    bn: '১৫+ বছরের বিশ্বমানের প্রযুক্তি দিয়ে ব্যথাহীন চিকিৎসার পথিকৃৎ। প্রতিটি হাসি যত্ন দিয়ে তৈরি।',
+                    en: 'See how a procedure works, which equipment is used and what to expect afterwards.',
+                    bn: 'একটি চিকিৎসা কীভাবে হয়, কোন যন্ত্র লাগে আর পরে কী আশা করবেন, দেখে নিন।',
                   })}
                 </p>
                 <div className="flex flex-wrap gap-6 text-sm text-gray-400">
-                  <span className="flex items-center gap-2"><CheckCircle size={16} className="text-teal" /> {t({ en: 'Painless Surgery', bn: 'ব্যথাহীন সার্জারি' })}</span>
+                  <span className="flex items-center gap-2"><CheckCircle size={16} className="text-teal" /> {t({ en: 'Comfort First', bn: 'আরাম সবার আগে' })}</span>
                   <span className="flex items-center gap-2"><CheckCircle size={16} className="text-teal" /> {t({ en: '3D CBCT Imaging', bn: '3D CBCT ইমেজিং' })}</span>
                   <span className="flex items-center gap-2"><CheckCircle size={16} className="text-teal" /> {t({ en: 'Laser Technology', bn: 'লেজার প্রযুক্তি' })}</span>
                 </div>
@@ -814,10 +811,10 @@ const HomePage = () => {
       <section className="py-20 md:py-28 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            title="Our Patient Reviews"
-            titleBn="আমাদের রোগীদের মতামত"
-            subtitle="Watch real patient experiences and treatment procedures"
-            subtitleBn="সত্যিকারের রোগীর অভিজ্ঞতা এবং চিকিৎসা পদ্ধতি দেখুন"
+            title="Treatments on Video"
+            titleBn="ভিডিওতে চিকিৎসা"
+            subtitle="Public videos from YouTube. They open in a new tab."
+            subtitleBn="ইউটিউবের সবার জন্য খোলা ভিডিও। নতুন ট্যাবে খোলে।"
           />
           <div ref={videoGridRef} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {youtubeVideos.map((video) => (
@@ -848,15 +845,6 @@ const HomePage = () => {
                 </a>
               </TiltCard>
             ))}
-          </div>
-          <div className="text-center mt-8">
-            <MagneticButton
-              href="https://www.youtube.com/@example-dental"
-              className="border-2 border-navy text-navy font-heading font-semibold rounded-xl px-8 py-3 text-sm hover:bg-navy hover:text-white transition-colors inline-flex items-center gap-2"
-            >
-              {t({ en: 'View All Videos on YouTube', bn: 'ইউটিউবে সব ভিডিও দেখুন' })}
-              <ArrowRight size={18} />
-            </MagneticButton>
           </div>
         </div>
       </section>

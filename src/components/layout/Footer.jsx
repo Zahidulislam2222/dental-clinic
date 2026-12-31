@@ -41,7 +41,7 @@ const Footer = () => {
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
-              {t({ en: 'Crafting Healthy Smiles Since 2009. Your trusted partner for comprehensive dental care in Dhaka.', bn: '২০০৯ সাল থেকে সুস্থ হাসি তৈরি করছি। ঢাকায় সম্পূর্ণ দন্ত চিকিৎসার জন্য আপনার বিশ্বস্ত সঙ্গী।' })}
+              {t({ en: 'Dental care explained in English and Bangla: what happens, how long it takes and what it costs.', bn: 'দাঁতের চিকিৎসা, বাংলা ও ইংরেজিতে: কী হয়, কত সময় লাগে আর কত খরচ।' })}
             </p>
             <div className="flex gap-3">
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-teal transition-colors">

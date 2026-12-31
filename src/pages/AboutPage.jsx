@@ -79,9 +79,9 @@ const timeline = [
   { year: '2015', en: 'FCPS in Oral & Maxillofacial Surgery', bn: 'ওরাল ও ম্যাক্সিলোফেসিয়াল সার্জারিতে FCPS' },
   { year: '2017', en: 'Founded Everyday Dental Surgery', bn: 'এভরিডে ডেন্টাল সার্জারি প্রতিষ্ঠা' },
   { year: '2019', en: 'UCLA gIDE Implant Dentistry certification', bn: 'UCLA gIDE ইমপ্লান্ট ডেন্টিস্ট্রি সার্টিফিকেশন' },
-  { year: '2021', en: '5,000+ successful surgeries milestone', bn: '৫,০০০+ সফল সার্জারির মাইলফলক' },
+  { year: '2021', en: 'Treatment plans and prices in writing', bn: 'লিখিত চিকিৎসা পরিকল্পনা ও মূল্য' },
   { year: '2023', en: 'Introduced 3D CBCT & Laser Surgery', bn: '3D CBCT এবং লেজার সার্জারি চালু' },
-  { year: '2026', en: '10,000+ patients treated, continuing excellence', bn: '১০,০০০+ রোগী চিকিৎসা, শ্রেষ্ঠত্ব অব্যাহত' },
+  { year: '2026', en: 'Website in English and Bangla', bn: 'বাংলা ও ইংরেজি ওয়েবসাইট' },
 ];
 
 const certifications = [
@@ -177,7 +177,7 @@ const AboutPage = () => {
         <title>About Dr. Arman Hossain | Everyday Dental Surgery</title>
         <meta
           name="description"
-          content="Meet Dr. Arman Hossain (Rafi) — Senior Dental Surgeon with FCPS, UCLA gIDE certification, and 10,000+ patients treated. Learn about his vision for world-class dental care in Bangladesh."
+          content="How a dental clinic's doctor page can look: training, timeline and values. The doctor on this page is sample content."
         />
         <meta property="og:title" content="About Dr. Arman Hossain | Everyday Dental Surgery" />
         <meta

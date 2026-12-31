@@ -1,7 +1,7 @@
 {
   "title": "Explore a safer patient journey",
   "intro": "A sample patient workspace. Try appointment status, consent, access decisions and a structured export. All records are sample data; changes exist only in this tab and reset on refresh.",
-  "banner": "Independent build · Not a real dental practice · No real appointments or medical advice",
+  "banner": "Independent build · Not a real dental practice · The doctor, reviews, prices and numbers are sample content · No real appointments or medical advice",
   "intakeNotice": "Real submissions are disabled. Please do not enter personal, medical or payment information. Explore the sample patient journey instead.",
   "roles": ["patient", "receptionist", "doctor", "admin"],
   "patient": {"id": "sample-patient-a", "name": "Sample Patient A", "birthDate": "1990-01-01"},
