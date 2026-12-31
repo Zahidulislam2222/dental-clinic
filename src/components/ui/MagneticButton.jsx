@@ -83,7 +83,7 @@ const MagneticButton = ({
         </>
       )}
       {/* Content */}
-      <span className="relative z-[2]">{children}</span>
+      <span className="relative z-[2] inline-flex items-center gap-3">{children}</span>
     </Tag>
   );
 };
