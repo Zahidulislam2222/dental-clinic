@@ -370,7 +370,7 @@ const HomePage = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 text-white">
                     <p className="font-heading font-bold text-lg">{t({ en: 'Dr. Arman Hossain', bn: 'ডা. আরমান হোসেন' })}</p>
-                    <p className="text-white/80 text-sm">{t({ en: 'Dental surgeon · sample profile', bn: 'ডেন্টাল সার্জন · নমুনা প্রোফাইল' })}</p>
+                    <p className="text-white/80 text-sm">{t({ en: 'Sample profile', bn: 'নমুনা প্রোফাইল' })}</p>
                   </div>
                 </div>
 
