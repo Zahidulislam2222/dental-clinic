@@ -51,13 +51,14 @@ for(const language of ['en','bn']) test(`headline ${language}: no letter is cut 
  });
  await expect.poll(cut).toEqual([]);
 });
-// Words that stand outside the phone screen once every card has slid in. Only what a finger can scroll sideways is left out.
-const cutWords=()=>[...document.querySelectorAll('main *')].filter(element=>{
+// Words that stand outside the phone screen. Only what a finger can scroll sideways is left out. A card that a fast scroll has
+// skipped slides in when it is seen, so the first one found is brought to the middle of the screen before the next look.
+const cutWords=()=>{const cut=[...document.querySelectorAll('main *')].filter(element=>{
  if(![...element.childNodes].some(node=>node.nodeType===3&&node.textContent.trim())||element.closest('[aria-hidden=true],svg'))return false;
  for(let parent=element;parent&&parent.tagName!=='MAIN';parent=parent.parentElement)if(/auto|scroll/.test(getComputedStyle(parent).overflowX))return false;
  const words=document.createRange();words.selectNodeContents(element);const box=words.getBoundingClientRect();
  return box.width>0&&(box.right>innerWidth+1||box.left<-1);
-}).map(element=>element.textContent.trim().slice(0,40));
+});cut[0]?.scrollIntoView({block:'center'});return cut.map(element=>element.textContent.trim().slice(0,40));};
 for(const language of ['en','bn']) test(`phone, ${language}: no page is wider than the screen and no word is cut at the side`,async({page})=>{
  test.setTimeout(180_000);
  await page.addInitScript(value=>localStorage.setItem('eds-language',value),language);
@@ -67,8 +68,8 @@ for(const language of ['en','bn']) test(`phone, ${language}: no page is wider th
   await page.goto(route);await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();await page.waitForTimeout(300);
   expect(await width(),`${route}, cards still waiting`).toBeLessThanOrEqual(0);
   await page.evaluate(async()=>{for(let y=0;y<document.documentElement.scrollHeight;y+=500){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,60));}});
-  await page.waitForTimeout(900);
-  expect(await width(),route).toBeLessThanOrEqual(0);expect(await page.evaluate(cutWords),route).toEqual([]);
+  await expect.poll(()=>page.evaluate(cutWords),{message:route,timeout:15_000}).toEqual([]);
+  expect(await width(),route).toBeLessThanOrEqual(0);
  }
  // The search above must be able to find something: push one heading out of the screen.
  await page.getByRole('main').getByRole('heading').first().evaluate(heading=>{heading.style.transform='translateX(200px)';});
