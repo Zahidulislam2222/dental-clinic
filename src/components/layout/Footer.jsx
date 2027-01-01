@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, Facebook, Youtube, Linkedin, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
+import CONTACT from '../../config/contact';
 
 const Footer = () => {
   const { t } = useLanguage();
@@ -43,20 +44,6 @@ const Footer = () => {
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
               {t({ en: 'Dental care explained in English and Bangla: what happens, how long it takes and what it costs.', bn: 'দাঁতের চিকিৎসা, বাংলা ও ইংরেজিতে: কী হয়, কত সময় লাগে আর কত খরচ।' })}
             </p>
-            <div className="flex gap-3">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-teal transition-colors">
-                <Facebook size={18} />
-              </a>
-              <a href="https://wa.me/8801712345678" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-teal transition-colors">
-                <MessageCircle size={18} />
-              </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-teal transition-colors">
-                <Youtube size={18} />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-teal transition-colors">
-                <Linkedin size={18} />
-              </a>
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -93,30 +80,21 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex gap-3 text-sm">
                 <MapPin size={18} className="text-teal flex-shrink-0 mt-0.5" />
-                <span className="text-gray-400">
-                  {t({
-                    en: '123/A, Greenview Plaza (3rd Floor), Mirpur Road, Dhanmondi, Dhaka',
-                    bn: 'গ্রিনভিউ প্লাজা (৩য় তলা), ১২৩/এ মিরপুর রোড, ধানমন্ডি, ঢাকা'
-                  })}
-                </span>
+                <span className="text-gray-400">{t(CONTACT.address)}</span>
               </div>
               <div className="flex gap-3 text-sm">
                 <Phone size={18} className="text-teal flex-shrink-0" />
-                <a href="tel:+8801712345678" className="text-gray-400 hover:text-teal transition-colors">
-                  +880 1712-345678
-                </a>
+                <span className="text-gray-400">{t(CONTACT.phone)}</span>
               </div>
               <div className="flex gap-3 text-sm">
                 <Mail size={18} className="text-teal flex-shrink-0" />
-                <a href="mailto:info@example-dental.com" className="text-gray-400 hover:text-teal transition-colors">
-                  info@example-dental.com
-                </a>
+                <span className="text-gray-400">{CONTACT.email}</span>
               </div>
               <div className="flex gap-3 text-sm">
                 <Clock size={18} className="text-teal flex-shrink-0" />
                 <div className="text-gray-400">
-                  <p>{t({ en: 'Sat–Thu: 5:00 PM – 9:00 PM', bn: 'শনি–বৃহস্পতি: ৫:০০ PM – ৯:০০ PM' })}</p>
-                  <p className="text-red-400">{t({ en: 'Friday: Closed', bn: 'শুক্রবার: বন্ধ' })}</p>
+                  <p>{t(CONTACT.hours)}</p>
+                  <p className="text-red-400">{t(CONTACT.closed)}</p>
                 </div>
               </div>
             </div>
@@ -127,10 +105,10 @@ const Footer = () => {
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
-          <p>&copy; 2026 Everyday Dental Surgery & Implant Center. {t({ en: 'All rights reserved.', bn: 'সর্বস্বত্ব সংরক্ষিত।' })}</p>
+          <p>&copy; {new Date().getFullYear()} Everyday Dental Surgery & Implant Center. {t({ en: 'All rights reserved.', bn: 'সর্বস্বত্ব সংরক্ষিত।' })}</p>
           <div className="flex flex-wrap gap-6">
-            <Link to="/experience">Sample patient journey</Link>
-            <Link to="/trust">Privacy & engineering</Link>
+            <Link to="/experience">{t({ en: 'Sample patient journey', bn: 'নমুনা রোগীর ধাপগুলো' })}</Link>
+            <Link to="/trust">{t({ en: 'Privacy & engineering', bn: 'গোপনীয়তা ও প্রযুক্তি' })}</Link>
             <Link to="/privacy-policy" className="hover:text-teal cursor-pointer transition-colors">{t({ en: 'Privacy Policy', bn: 'গোপনীয়তা নীতি' })}</Link>
             <Link to="/terms" className="hover:text-teal cursor-pointer transition-colors">{t({ en: 'Terms & Conditions', bn: 'শর্তাবলী' })}</Link>
           </div>

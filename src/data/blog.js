@@ -34,7 +34,7 @@ Many patients worry about pain after the treatment. While some mild tenderness i
 
 **The Bottom Line**
 
-If you have been putting off a root canal because of fear, we encourage you to reconsider. The technology and techniques available today bear almost no resemblance to root canals of 20 or 30 years ago. At our clinic, Dr. Arman Hossain (Rafi) has performed thousands of root canals using the latest rotary technology, and patient comfort is always the top priority. Plus, with our current 50% discount on all root canal treatments, there has never been a better time to take care of that problematic tooth.
+If you have been putting off a root canal because of fear, we encourage you to reconsider. The technology and techniques available today bear almost no resemblance to root canals of 20 or 30 years ago. At our clinic, Dr. Arman Hossain (Rafi) uses the latest rotary technology, and patient comfort is always the top priority. Plus, with our current 50% discount on all root canal treatments, there has never been a better time to take care of that problematic tooth.
 
 Remember: a root canal saves your natural tooth. The alternative — extraction — leads to bone loss, shifting of neighboring teeth, and the need for costly replacements like implants or bridges. Saving your natural tooth is almost always the best option, and modern root canal treatment makes it easier and more comfortable than ever.`,
     contentBn: `যদি কেউ আপনাকে বলে যে রুট ক্যানেল সবচেয়ে ভয়ঙ্কর ডেন্টাল পদ্ধতিগুলোর একটি, তারা ভুল বলবে না — অন্তত ঐতিহাসিকভাবে। কয়েক দশক ধরে, রুট ক্যানেল ট্রিটমেন্ট একটি ভয়ানক খ্যাতি বহন করেছে। রোগীরা মাস বা বছরও প্রয়োজনীয় চিকিৎসা বিলম্বিত করতেন। কিন্তু ২০২৬ সালে প্রতিটি রোগীর যা শুনতে হবে তা হলো: আধুনিক রুট ক্যানেল ট্রিটমেন্ট প্রায় ব্যথামুক্ত, এবং অনেক ক্ষেত্রে এটি ফিলিং করার চেয়ে বেশি অস্বস্তিকর নয়।
@@ -466,7 +466,7 @@ For treatments above ৳20,000, we offer EMI (installment) options to make the i
 
 **Step 6: Questions and Next Steps (5-10 minutes)**
 
-The consultation concludes with an open discussion where you can ask any questions you have. Common questions include: How painful is the surgery? (Most patients compare it to having a tooth extracted — manageable with local anaesthesia and over-the-counter pain relief.) What is the success rate? (Dental implants have a success rate of approximately 95-98% over 10 years.) How long do implants last? (With proper care, a lifetime for the implant itself; the crown may need replacement after 15-20 years.) Can I get implants if I smoke? (Smoking significantly increases the risk of implant failure — we strongly recommend quitting before surgery.)
+The consultation concludes with an open discussion where you can ask any questions you have. Common questions include: How painful is the surgery? (Most patients compare it to having a tooth extracted — manageable with local anaesthesia and over-the-counter pain relief.) Do implants hold? (Most implants are still in place after ten years. Your own chances depend on your bone, your gums, your health and your care.) How long do implants last? (With proper care, a lifetime for the implant itself; the crown may need replacement after 15-20 years.) Can I get implants if I smoke? (Smoking significantly increases the risk of implant failure — we strongly recommend quitting before surgery.)
 
 If you are ready to proceed, the next step is scheduling the implant placement surgery. If you need time to consider, there is absolutely no pressure. We want you to feel fully informed and confident in your decision.
 
@@ -474,7 +474,7 @@ If you are ready to proceed, the next step is scheduling the implant placement s
 
 To make the most of your consultation, bring a list of all medications and supplements you take, your medical records if you have relevant health conditions, any previous dental X-rays or records, a list of questions you want to ask, and if possible, come with a family member or friend for support and to help remember the information discussed.
 
-At Everyday Dental Surgery & Implant Center, our goal is to make the implant journey as smooth, transparent, and comfortable as possible. We believe that a thorough consultation is the foundation of a successful outcome. Call +880 1712-345678 or use our online booking form to schedule your consultation today.`,
+At Everyday Dental Surgery & Implant Center, our goal is to make the implant journey as smooth, transparent, and comfortable as possible. We believe that a thorough consultation is the foundation of a successful outcome. Use our online booking form to schedule your consultation.`,
     contentBn: `ডেন্টাল ইমপ্ল্যান্ট নেওয়ার সিদ্ধান্ত একটি গুরুত্বপূর্ণ সিদ্ধান্ত — আর্থিক ও স্বাস্থ্য উভয় দিক থেকে। প্রথম পরামর্শের আগে অনিশ্চিত বা উদ্বিগ্ন বোধ করা স্বাভাবিক। কিন্তু এই প্রাথমিক ভিজিটে কী ঘটে তা বোঝা আপনার উদ্বেগ কমাতে সাহায্য করবে।
 
 **ধাপ ১: মেডিক্যাল ও ডেন্টাল ইতিহাস পর্যালোচনা (১০-১৫ মিনিট)**
@@ -487,11 +487,11 @@ At Everyday Dental Surgery & Implant Center, our goal is to make the implant jou
 
 **ধাপ ৩: ডায়াগনস্টিক ইমেজিং (১৫-২০ মিনিট)**
 
-আমরা আপনার চোয়ালের হাড়, দাঁত, স্নায়ু ও সাইনাসের বিস্তারিত ত্রিমাত্রিক ইমেজ তৈরি করতে 3D CBCT ব্যবহার করি। CBCT স্ক্যান দ্রুত (প্রায় ২০-৩০ সেকেন্ড) ও ব্যথামুক্ত। ফলাফল ড. শিমুলকে প্রস্তাবিত ইমপ্ল্যান্ট সাইটে আপনার চোয়ালের হাড়ের উচ্চতা, প্রস্থ ও ঘনত্ব সুনির্দিষ্টভাবে পরিমাপ করতে দেয়।
+আমরা আপনার চোয়ালের হাড়, দাঁত, স্নায়ু ও সাইনাসের বিস্তারিত ত্রিমাত্রিক ইমেজ তৈরি করতে 3D CBCT ব্যবহার করি। CBCT স্ক্যান দ্রুত (প্রায় ২০-৩০ সেকেন্ড) ও ব্যথামুক্ত। ফলাফল ডা. রফিকে প্রস্তাবিত ইমপ্ল্যান্ট সাইটে আপনার চোয়ালের হাড়ের উচ্চতা, প্রস্থ ও ঘনত্ব সুনির্দিষ্টভাবে পরিমাপ করতে দেয়।
 
 **ধাপ ৪: ট্রিটমেন্ট প্ল্যান উপস্থাপন (১৫-২০ মিনিট)**
 
-ড. শিমুল একটি কাস্টমাইজড ট্রিটমেন্ট প্ল্যান উপস্থাপন করবেন — কোন ধরনের ইমপ্ল্যান্ট সিস্টেম সুপারিশ করা হচ্ছে, ইমপ্ল্যান্টের সংখ্যা, বোন গ্রাফটিং প্রয়োজন কিনা, প্রত্যাশিত সময়রেখা এবং বিস্তারিত খরচ বিভাজন। মোট চিকিৎসা সময় সাধারণত ৪-৮ মাস।
+ডা. রফি একটি কাস্টমাইজড ট্রিটমেন্ট প্ল্যান উপস্থাপন করবেন — কোন ধরনের ইমপ্ল্যান্ট সিস্টেম সুপারিশ করা হচ্ছে, ইমপ্ল্যান্টের সংখ্যা, বোন গ্রাফটিং প্রয়োজন কিনা, প্রত্যাশিত সময়রেখা এবং বিস্তারিত খরচ বিভাজন। মোট চিকিৎসা সময় সাধারণত ৪-৮ মাস।
 
 **ধাপ ৫: খরচ আলোচনা ও পেমেন্ট অপশন (৫-১০ মিনিট)**
 
@@ -499,11 +499,11 @@ At Everyday Dental Surgery & Implant Center, our goal is to make the implant jou
 
 **ধাপ ৬: প্রশ্ন ও পরবর্তী পদক্ষেপ (৫-১০ মিনিট)**
 
-পরামর্শ একটি উন্মুক্ত আলোচনায় শেষ হয়। ডেন্টাল ইমপ্ল্যান্টের সাফল্যের হার ১০ বছরে প্রায় ৯৫-৯৮%। সঠিক যত্নে, ইমপ্ল্যান্ট নিজে আজীবন টিকতে পারে।
+পরামর্শ একটি উন্মুক্ত আলোচনায় শেষ হয়। বেশির ভাগ ইমপ্ল্যান্ট দশ বছর পরেও টিকে থাকে। আপনার ক্ষেত্রে ফল নির্ভর করে হাড়, মাড়ি, স্বাস্থ্য ও যত্নের উপর। সঠিক যত্নে, ইমপ্ল্যান্ট নিজে আজীবন টিকতে পারে।
 
 **আপনার পরামর্শের জন্য প্রস্তুতি**
 
-সব ওষুধের তালিকা, মেডিক্যাল রেকর্ড, পূর্ববর্তী ডেন্টাল এক্স-রে এবং প্রশ্নের তালিকা নিয়ে আসুন। আজই +880 1712-345678 কল করুন বা আমাদের অনলাইন বুকিং ফর্ম ব্যবহার করুন।`,
+সব ওষুধের তালিকা, মেডিক্যাল রেকর্ড, পূর্ববর্তী ডেন্টাল এক্স-রে এবং প্রশ্নের তালিকা নিয়ে আসুন। পরামর্শের সময় ঠিক করতে আমাদের অনলাইন বুকিং ফর্ম ব্যবহার করুন।`,
     date: "2026-01-08",
     author: "Dr. Arman Hossain (Rafi)",
     tags: [

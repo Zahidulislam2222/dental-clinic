@@ -12,6 +12,8 @@ for (const route of paths) test(`route ${route}: no external traffic, no active 
  await page.waitForTimeout(1100);
  expect(errors).toEqual([]);expect(requests).toEqual([]);
  expect(await page.locator('form').count()).toBe(0);
+ // The practice does not exist: no link may reach a phone, a chat, a mailbox or a profile of somebody else.
+ expect(await page.locator('a[href^="tel:"],a[href^="sms:"],a[href^="mailto:"],a[href*="wa.me"],a[href*="whatsapp"],a[href*="facebook.com"],a[href*="instagram.com"],a[href*="linkedin.com"]').count()).toBe(0);
  expect(await page.locator('input:enabled,textarea:enabled').count()).toBe(0);
 });
 test('patient workflow: deny role, hold, erase, reset and export',async({page})=>{
@@ -33,6 +35,28 @@ for(const route of ['/experience','/trust']) test(`${route}: accessible new cont
  const results=await new AxeBuilder({page}).include('#main-content').analyze();expect(results.violations).toEqual([]);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
  await page.keyboard.press('Tab');await expect(page.getByRole('link',{name:'Skip to content'})).toBeFocused();
+});
+for(const language of ['en','bn']) test(`headline ${language}: no letter is cut off`,async({page})=>{
+ await page.addInitScript(value=>localStorage.setItem('eds-language',value),language);
+ await page.goto('/');await expect.poll(()=>page.locator('.hero-word').count()).toBeGreaterThan(1);
+ // Each word slides in inside a frame that hides what sticks out. Compare the frame with the drawn letters, until the words stand still.
+ const cut=()=>page.locator('.hero-word').evaluateAll(words=>{
+  const pen=document.createElement('canvas').getContext('2d');
+  return words.filter(word=>{
+   const style=getComputedStyle(word),frame=word.parentElement.getBoundingClientRect(),mark=document.createElement('i');
+   mark.style.cssText='display:inline-block;width:0;height:0';word.append(mark);const baseline=mark.getBoundingClientRect().bottom;mark.remove();
+   pen.font=`${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;const ink=pen.measureText(word.textContent);
+   return baseline-ink.actualBoundingBoxAscent<frame.top-0.5||baseline+ink.actualBoundingBoxDescent>frame.bottom+0.5;
+  }).map(word=>word.textContent);
+ });
+ await expect.poll(cut).toEqual([]);
+});
+test('no page is wider than a phone, also while cards wait to slide in',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const route of ['/','/about','/conferences','/contact','/community','/appointment']){
+  await page.goto(route);await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();await page.waitForTimeout(700);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth),route).toBeLessThanOrEqual(0);
+ }
 });
 test('protected routes do not open a clinical portal',async({page})=>{
  await page.goto('/admin');await expect(page).toHaveURL(/\/login$/);

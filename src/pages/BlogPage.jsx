@@ -132,12 +132,12 @@ const BlogPage = () => {
         </title>
         <meta
           name="description"
-          content="Expert dental health insights, tips, and articles from Dr. Arman Hossain at Everyday Dental Surgery, Rangpur."
+          content="Articles about teeth and treatments in plain words, in English and Bangla. Sample content, not medical advice."
         />
         <meta property="og:title" content="Dental Health Blog | Everyday Dental Surgery" />
         <meta
           property="og:description"
-          content="Read expert dental health articles on root canals, implants, orthodontics, oral hygiene, and more."
+          content="Articles about root canals, implants, braces and daily care in plain words. Sample content, not medical advice."
         />
       </Helmet>
 
@@ -156,8 +156,8 @@ const BlogPage = () => {
           </h1>
           <p className="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto">
             {t({
-              en: 'Expert insights from Dr. Arman Hossain',
-              bn: 'ডা. আরমানের বিশেষজ্ঞ অন্তর্দৃষ্টি',
+              en: 'Teeth and treatments in plain words',
+              bn: 'সহজ ভাষায় দাঁত ও চিকিৎসার কথা',
             })}
           </p>
           <div className="mt-4 h-1 w-20 rounded-full bg-teal mx-auto" />

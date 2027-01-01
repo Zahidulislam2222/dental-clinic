@@ -9,9 +9,9 @@ export const faqCategories = [
         question: "Do I need an appointment?",
         questionBn: "আমার কি অ্যাপয়েন্টমেন্ট নেওয়া দরকার?",
         answer:
-          "Yes, we recommend booking at least 1 day in advance to ensure you get a convenient time slot. Walk-ins are welcome but may have to wait depending on the schedule. To book an appointment, call us at +880 1712-345678.",
+          "Yes, we recommend booking at least 1 day in advance to ensure you get a convenient time slot. Walk-ins are welcome but may have to wait depending on the schedule. To book an appointment, use the booking page.",
         answerBn:
-          "হ্যাঁ, আমরা সুবিধাজনক সময় নিশ্চিত করতে কমপক্ষে ১ দিন আগে বুকিং করার পরামর্শ দিই। ওয়াক-ইন স্বাগত কিন্তু শিডিউলের উপর নির্ভর করে অপেক্ষা করতে হতে পারে। অ্যাপয়েন্টমেন্ট বুক করতে কল করুন +880 1712-345678।",
+          "হ্যাঁ, আমরা সুবিধাজনক সময় নিশ্চিত করতে কমপক্ষে ১ দিন আগে বুকিং করার পরামর্শ দিই। ওয়াক-ইন স্বাগত কিন্তু শিডিউলের উপর নির্ভর করে অপেক্ষা করতে হতে পারে। অ্যাপয়েন্টমেন্ট নিতে বুকিং পাতা ব্যবহার করুন।",
       },
       {
         id: "bk-2",
@@ -27,9 +27,9 @@ export const faqCategories = [
         question: "Can I book online?",
         questionBn: "আমি কি অনলাইনে বুক করতে পারি?",
         answer:
-          "Yes, you can book online using the appointment form on our website, or send us a message on WhatsApp at +880 1712-345678. We will confirm your appointment within a few hours.",
+          "Yes, you can book online using the appointment form on our website. We will confirm your appointment within a few hours.",
         answerBn:
-          "হ্যাঁ, আপনি আমাদের ওয়েবসাইটের অ্যাপয়েন্টমেন্ট ফর্ম ব্যবহার করে অনলাইনে বুক করতে পারেন, অথবা WhatsApp-এ +880 1712-345678 নম্বরে মেসেজ পাঠাতে পারেন। আমরা কয়েক ঘণ্টার মধ্যে আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত করব।",
+          "হ্যাঁ, আপনি আমাদের ওয়েবসাইটের অ্যাপয়েন্টমেন্ট ফর্ম ব্যবহার করে অনলাইনে বুক করতে পারেন। আমরা কয়েক ঘণ্টার মধ্যে আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত করব।",
       },
       {
         id: "bk-4",
@@ -115,7 +115,7 @@ export const faqCategories = [
         answer:
           "Street parking is available near Greenview Plaza, close to Dhanmondi Rail Gate. The area is easily accessible by public transport as well — Dhanmondi intersection is a major transit hub. Rickshaws and CNGs can drop you right at our building entrance.",
         answerBn:
-          "গ্রিনভিউ প্লাজাের কাছে, ধানমন্ডি রেল গেটের কাছাকাছি রাস্তায় পার্কিং পাওয়া যায়। এলাকাটি গণপরিবহনেও সহজে অ্যাক্সেসযোগ্য — ধানমন্ডি মোড় একটি প্রধান ট্রানজিট হাব। রিকশা ও CNG আমাদের বিল্ডিংয়ের প্রবেশদ্বারে আপনাকে নামিয়ে দিতে পারে।",
+          "গ্রিনভিউ প্লাজার কাছে, ধানমন্ডি রেল গেটের কাছাকাছি রাস্তায় পার্কিং পাওয়া যায়। এলাকাটি গণপরিবহনেও সহজে অ্যাক্সেসযোগ্য — ধানমন্ডি মোড় একটি প্রধান ট্রানজিট হাব। রিকশা ও CNG আমাদের বিল্ডিংয়ের প্রবেশদ্বারে আপনাকে নামিয়ে দিতে পারে।",
       },
     ],
   },

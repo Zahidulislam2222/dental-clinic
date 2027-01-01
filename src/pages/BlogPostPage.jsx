@@ -386,7 +386,7 @@ const articles = [
 <p>This is where modern technology truly shines. You will have digital periapical X-rays taken of the implant area, along with a panoramic OPG image for a complete view of both jaws. In many cases, a 3D CBCT (Cone Beam Computed Tomography) scan is performed. This three-dimensional image provides incredibly detailed information about your bone density, bone volume, the location of nerves and sinuses, and the precise anatomy of the area. This data is essential for planning implant placement with millimetre-level accuracy.</p>
 
 <h2>Step 4: Treatment Plan Discussion</h2>
-<p>Based on the examination and imaging results, Dr. Das will explain whether you are a good candidate for implants and outline your personalized treatment plan. This discussion covers the type of implant recommended (single tooth, multiple teeth, or full arch), whether bone grafting is needed to build up insufficient bone, the number of appointments required, the estimated timeline from placement to final restoration, and the expected success rate for your specific case.</p>
+<p>Based on the examination and imaging results, Dr. Rafi will explain whether you are a good candidate for implants and outline your personalized treatment plan. This discussion covers the type of implant recommended (single tooth, multiple teeth, or full arch), whether bone grafting is needed to build up insufficient bone, the number of appointments required, the estimated timeline from placement to final restoration, and the expected success rate for your specific case.</p>
 
 <h2>Step 5: Cost and Payment Options</h2>
 <p>Transparency about costs is a priority at Everyday Dental Surgery. You will receive a detailed breakdown of all costs involved — implant placement, the abutment, the final crown, any additional procedures like bone grafting, and follow-up visits. We offer flexible payment plans and can discuss financing options to make your treatment affordable.</p>
@@ -412,7 +412,7 @@ const articles = [
 <p>আপনার ডিজিটাল পেরিয়াপিকাল এক্স-রে, প্যানোরামিক OPG এবং 3D CBCT স্ক্যান হবে। এই ত্রিমাত্রিক চিত্র আপনার হাড়ের ঘনত্ব, আয়তন, স্নায়ু এবং সাইনাসের অবস্থান সম্পর্কে অবিশ্বাস্যভাবে বিস্তারিত তথ্য প্রদান করে।</p>
 
 <h2>ধাপ ৪: চিকিৎসা পরিকল্পনা আলোচনা</h2>
-<p>পরীক্ষা এবং ইমেজিং ফলাফলের উপর ভিত্তি করে, ডা. দাস ব্যাখ্যা করবেন আপনি ইমপ্লান্টের জন্য ভালো প্রার্থী কিনা এবং আপনার ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা রূপরেখা দেবেন।</p>
+<p>পরীক্ষা এবং ইমেজিং ফলাফলের উপর ভিত্তি করে, ডা. রফি ব্যাখ্যা করবেন আপনি ইমপ্লান্টের জন্য ভালো প্রার্থী কিনা এবং আপনার ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা রূপরেখা দেবেন।</p>
 
 <h2>ধাপ ৫: খরচ এবং পেমেন্ট বিকল্প</h2>
 <p>খরচ সম্পর্কে স্বচ্ছতা এভরিডে ডেন্টাল সার্জারিতে অগ্রাধিকার। আপনি সমস্ত খরচের বিস্তারিত ভাঙ্গন পাবেন। আমরা নমনীয় পেমেন্ট প্ল্যান অফার করি।</p>
@@ -552,12 +552,12 @@ const BlogPostPage = () => {
                   {t({ en: 'About the Author', bn: 'লেখক সম্পর্কে' })}
                 </h3>
                 <p className="font-heading font-semibold text-teal text-sm mt-1">
-                  Dr. Arman Hossain (Rafi), BDS, FCPS
+                  {t({ en: 'Dr. Arman Hossain (Rafi) · sample profile', bn: 'ডা. আরমান হোসেন (রফি) · নমুনা প্রোফাইল' })}
                 </p>
                 <p className="text-gray text-sm leading-relaxed mt-2">
                   {t({
-                    en: 'Dr. Arman Hossain is the founder and chief dental surgeon at Everyday Dental Surgery, Rangpur. With extensive training in oral and maxillofacial surgery including UCLA-trained implant expertise, he is dedicated to providing world-class dental care with a compassionate, patient-first approach.',
-                    bn: 'ডা. আরমান হোসেন রংপুরের এভরিডে ডেন্টাল সার্জারির প্রতিষ্ঠাতা ও প্রধান দন্ত শল্যচিকিৎসক। UCLA-প্রশিক্ষিত ইমপ্লান্ট দক্ষতাসহ ওরাল ও ম্যাক্সিলোফেসিয়াল সার্জারিতে ব্যাপক প্রশিক্ষণের সাথে, তিনি সহানুভূতিশীল, রোগী-প্রথম পদ্ধতিতে বিশ্বমানের দন্ত চিকিৎসা প্রদানে নিবেদিত।',
+                    en: 'This doctor does not exist. The articles show how a clinic can explain its treatments in plain words, in two languages. They are not medical advice.',
+                    bn: 'এই ডাক্তার বাস্তবে নেই। একটি ক্লিনিক কীভাবে সহজ ভাষায়, দুই ভাষায় চিকিৎসা বোঝাতে পারে, লেখাগুলো তা দেখায়। এগুলো চিকিৎসা পরামর্শ নয়।',
                   })}
                 </p>
               </div>

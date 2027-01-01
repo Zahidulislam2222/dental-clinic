@@ -9,7 +9,6 @@ import {
   CreditCard,
   HelpCircle,
   Phone,
-  MessageCircle,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import PageTransition from '../components/ui/PageTransition';
@@ -53,8 +52,8 @@ const faqData = {
         bn: 'আমার কি অ্যাপয়েন্টমেন্ট দরকার?',
       },
       answer: {
-        en: 'Yes, we recommend booking at least 1 day in advance. Walk-ins are welcome but may face waiting time. Call +880 1712-345678 to confirm.',
-        bn: 'হ্যাঁ, কমপক্ষে ১ দিন আগে বুকিং দেওয়ার পরামর্শ দিই। ওয়াক-ইন স্বাগত কিন্তু অপেক্ষা করতে হতে পারে। নিশ্চিত করতে +৮৮০ ১৭১২-৩৪৫৬৭৮ কল করুন।',
+        en: 'Yes, we recommend booking at least 1 day in advance. Walk-ins are welcome but may face waiting time. The booking page shows the free times.',
+        bn: 'হ্যাঁ, কমপক্ষে ১ দিন আগে বুকিং দেওয়ার পরামর্শ দিই। ওয়াক-ইন স্বাগত কিন্তু অপেক্ষা করতে হতে পারে। ফাঁকা সময়গুলো বুকিং পাতায় দেখা যায়।',
       },
     },
     {
@@ -73,8 +72,8 @@ const faqData = {
         bn: 'আমি কি অনলাইনে বুকিং দিতে পারি?',
       },
       answer: {
-        en: 'Yes, use our online appointment form or WhatsApp us at +880 1712-345678.',
-        bn: 'হ্যাঁ, আমাদের অনলাইন অ্যাপয়েন্টমেন্ট ফর্ম ব্যবহার করুন বা +৮৮০ ১৭১২-৩৪৫৬৭৮ এ হোয়াটসঅ্যাপ করুন।',
+        en: 'Yes, use our online appointment form.',
+        bn: 'হ্যাঁ, আমাদের অনলাইন অ্যাপয়েন্টমেন্ট ফর্ম ব্যবহার করুন।',
       },
     },
     {
@@ -158,7 +157,7 @@ const faqData = {
       },
       answer: {
         en: 'Street parking is available near Greenview Plaza. We are near Dhanmondi Rail Gate — easily accessible by CNG and rickshaw.',
-        bn: 'গ্রিনভিউ প্লাজাের কাছে রাস্তায় পার্কিং আছে। ধানমন্ডি রেলগেটের কাছে — CNG এবং রিকশায় সহজে আসা যায়।',
+        bn: 'গ্রিনভিউ প্লাজার কাছে রাস্তায় পার্কিং আছে। ধানমন্ডি রেলগেটের কাছে — CNG এবং রিকশায় সহজে আসা যায়।',
       },
     },
   ],
@@ -185,12 +184,12 @@ const faqData = {
     },
     {
       question: {
-        en: 'Are the advertised discounts real?',
-        bn: 'বিজ্ঞাপিত ছাড়গুলো কি আসল?',
+        en: 'Which discounts are running?',
+        bn: 'এখন কোন ছাড়গুলো চলছে?',
       },
       answer: {
-        en: 'Yes — Root Canal 50% OFF and Braces 20% OFF are active promotions. Call to confirm current offers.',
-        bn: 'হ্যাঁ — রুট ক্যানাল ৫০% ছাড় এবং ব্রেসেস ২০% ছাড় সক্রিয় প্রচার। বর্তমান অফার নিশ্চিত করতে কল করুন।',
+        en: 'Root canal treatment 50% off and braces 20% off. The pricing page shows the current offers.',
+        bn: 'রুট ক্যানাল চিকিৎসায় ৫০% এবং ব্রেসেসে ২০% ছাড়। বর্তমান অফার মূল্যতালিকা পাতায় দেখুন।',
       },
     },
   ],
@@ -322,9 +321,9 @@ const FAQPage = () => {
                 <Phone size={20} />
                 {t({ en: 'Contact Us', bn: 'যোগাযোগ করুন' })}
               </MagneticButton>
-              <MagneticButton href="https://wa.me/8801712345678" className="border-2 border-white text-white font-heading font-semibold rounded-xl px-8 py-4 text-lg hover:bg-white hover:text-teal transition-colors inline-flex items-center gap-2">
-                <MessageCircle size={20} />
-                {t({ en: 'WhatsApp Us', bn: 'হোয়াটসঅ্যাপ করুন' })}
+              <MagneticButton to="/appointment" className="border-2 border-white text-white font-heading font-semibold rounded-xl px-8 py-4 text-lg hover:bg-white hover:text-teal transition-colors inline-flex items-center gap-2">
+                <CalendarDays size={20} />
+                {t({ en: 'Book a Visit', bn: 'ভিজিট বুক করুন' })}
               </MagneticButton>
             </div>
           </div>

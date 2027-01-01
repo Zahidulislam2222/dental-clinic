@@ -5,9 +5,6 @@ import {
   GraduationCap,
   Award,
   Stethoscope,
-  BookOpen,
-  Globe,
-  BarChart3,
   Eye,
   Target,
   Heart,
@@ -18,10 +15,8 @@ import {
   Microscope,
   Gem,
   Brain,
-  Sigma,
   Layers,
   Palette,
-  TrendingUp,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
@@ -43,56 +38,35 @@ import { ScrollParallax3D } from '../components/ui/ToothReveal';
 /*  DATA                                                               */
 /* ------------------------------------------------------------------ */
 
+// A sample profile: subjects only. No institution and no title that a real person could hold.
 const credentials = [
-  {
-    icon: GraduationCap,
-    label: { en: 'BDS — National Dental College', bn: 'BDS — ন্যাশনাল ডেন্টাল কলেজ' },
-  },
-  {
-    icon: Award,
-    label: {
-      en: 'FCPS (Oral & Maxillofacial Surgery) — BCPS Bangladesh',
-      bn: 'FCPS (ওরাল ও ম্যাক্সিলোফেসিয়াল সার্জারি) — BCPS বাংলাদেশ',
-    },
-  },
-  {
-    icon: Stethoscope,
-    label: { en: 'D-Prostho — Prosthodontics Specialization', bn: 'D-Prostho — প্রোস্থোডন্টিক্স বিশেষায়ন' },
-  },
-  {
-    icon: BookOpen,
-    label: { en: 'MPH — Master of Public Health', bn: 'MPH — মাস্টার অব পাবলিক হেলথ' },
-  },
-  {
-    icon: Globe,
-    label: { en: 'UCLA gIDE — Implant Dentistry Master Program', bn: 'UCLA gIDE — ইমপ্লান্ট ডেন্টিস্ট্রি মাস্টার প্রোগ্রাম' },
-  },
-  {
-    icon: BarChart3,
-    label: { en: 'Six Sigma Black Belt — Clinical Management', bn: 'সিক্স সিগমা ব্ল্যাক বেল্ট — ক্লিনিক্যাল ম্যানেজমেন্ট' },
-  },
+  { icon: GraduationCap, label: { en: 'Dental treatment', bn: 'দাঁতের চিকিৎসা' } },
+  { icon: Award, label: { en: 'Further training in oral surgery', bn: 'ওরাল সার্জারিতে উচ্চতর প্রশিক্ষণ' } },
+  { icon: Stethoscope, label: { en: 'Root canal treatment', bn: 'রুট ক্যানাল চিকিৎসা' } },
+  { icon: Gem, label: { en: 'Crowns, bridges and dentures', bn: 'ক্রাউন, ব্রিজ ও ডেনচার' } },
+  { icon: Layers, label: { en: 'Dental implants', bn: 'ডেন্টাল ইমপ্লান্ট' } },
+  { icon: ShieldCheck, label: { en: 'Patient safety', bn: 'রোগীর নিরাপত্তা' } },
 ];
 
 const timeline = [
-  { year: '2009', en: 'Started dental practice in Dhaka', bn: 'ঢাকায় দন্ত চিকিৎসা শুরু' },
-  { year: '2012', en: 'Completed BDS from National Dental College', bn: 'ন্যাশনাল ডেন্টাল কলেজ থেকে BDS সম্পন্ন' },
-  { year: '2015', en: 'FCPS in Oral & Maxillofacial Surgery', bn: 'ওরাল ও ম্যাক্সিলোফেসিয়াল সার্জারিতে FCPS' },
-  { year: '2017', en: 'Founded Everyday Dental Surgery', bn: 'এভরিডে ডেন্টাল সার্জারি প্রতিষ্ঠা' },
-  { year: '2019', en: 'UCLA gIDE Implant Dentistry certification', bn: 'UCLA gIDE ইমপ্লান্ট ডেন্টিস্ট্রি সার্টিফিকেশন' },
+  { year: '2012', en: 'Finished dental school', bn: 'ডেন্টাল কলেজের পড়া শেষ' },
+  { year: '2015', en: 'Further training in oral surgery', bn: 'ওরাল সার্জারিতে উচ্চতর প্রশিক্ষণ' },
+  { year: '2017', en: 'Opened the clinic', bn: 'ক্লিনিক চালু' },
+  { year: '2019', en: 'Training in dental implants', bn: 'ডেন্টাল ইমপ্লান্টে প্রশিক্ষণ' },
   { year: '2021', en: 'Treatment plans and prices in writing', bn: 'লিখিত চিকিৎসা পরিকল্পনা ও মূল্য' },
-  { year: '2023', en: 'Introduced 3D CBCT & Laser Surgery', bn: '3D CBCT এবং লেজার সার্জারি চালু' },
+  { year: '2023', en: '3D X-rays in the clinic', bn: 'ক্লিনিকেই 3D এক্স-রে' },
   { year: '2026', en: 'Website in English and Bangla', bn: 'বাংলা ও ইংরেজি ওয়েবসাইট' },
 ];
 
-const certifications = [
-  { label: 'UCLA gIDE', icon: Globe },
-  { label: 'OSSTEM Certified', icon: ShieldCheck },
-  { label: 'FCPS', icon: Award },
-  { label: 'MFDS', icon: Microscope },
-  { label: 'Six Sigma Black Belt', icon: Sigma },
-  { label: 'Piezo Surgery', icon: Layers },
-  { label: 'Veneer Masterclass', icon: Palette },
-  { label: 'Biostatistics Research', icon: TrendingUp },
+const trainingAreas = [
+  { en: 'Dental implants', bn: 'ডেন্টাল ইমপ্লান্ট', icon: Layers },
+  { en: 'Oral surgery', bn: 'ওরাল সার্জারি', icon: Stethoscope },
+  { en: 'Root canal treatment', bn: 'রুট ক্যানাল চিকিৎসা', icon: Microscope },
+  { en: 'Crowns and bridges', bn: 'ক্রাউন ও ব্রিজ', icon: Gem },
+  { en: 'Braces', bn: 'ব্রেসেস', icon: Target },
+  { en: 'Veneers', bn: 'ভিনিয়ার', icon: Palette },
+  { en: 'Laser treatment', bn: 'লেজার চিকিৎসা', icon: Eye },
+  { en: 'Patient safety', bn: 'রোগীর নিরাপত্তা', icon: ShieldCheck },
 ];
 
 const missionVisionValues = [
@@ -100,41 +74,26 @@ const missionVisionValues = [
     icon: Eye,
     heading: { en: 'Vision', bn: 'দৃষ্টিভঙ্গি' },
     text: {
-      en: 'To redefine dental care in Bangladesh with world-class standards',
-      bn: 'বিশ্বমানের মান দিয়ে বাংলাদেশে দন্ত চিকিৎসা পুনরায় সংজ্ঞায়িত করা',
+      en: 'Dental care that everybody can understand',
+      bn: 'সবার কাছে সহজবোধ্য দাঁতের চিকিৎসা',
     },
   },
   {
     icon: Target,
     heading: { en: 'Mission', bn: 'লক্ষ্য' },
     text: {
-      en: 'Compassionate, patient-first care using cutting-edge technology',
-      bn: 'অত্যাধুনিক প্রযুক্তি ব্যবহার করে সহানুভূতিশীল, রোগী-প্রথম যত্ন',
+      en: 'Explain first, then treat, in the language of the patient',
+      bn: 'আগে বোঝানো, তারপর চিকিৎসা, রোগীর নিজের ভাষায়',
     },
   },
   {
     icon: Heart,
     heading: { en: 'Values', bn: 'মূল্যবোধ' },
     text: {
-      en: 'Honesty, Innovation, Compassion — in every interaction',
-      bn: 'সততা, উদ্ভাবন, সহানুভূতি — প্রতিটি মিথষ্ক্রিয়ায়',
+      en: 'Clear prices, careful work and time for questions',
+      bn: 'স্পষ্ট মূল্য, যত্ন নিয়ে কাজ এবং প্রশ্নের জন্য সময়',
     },
   },
-];
-
-const certificateImages = [
-  { src: media.image31, alt: 'Certificate 1' },
-  { src: media.image31, alt: 'Certificate 2' },
-  { src: media.image31, alt: 'Certificate 3' },
-  { src: media.image31, alt: 'Certificate 4' },
-  { src: media.image31, alt: 'Certificate 5' },
-  { src: media.image31, alt: 'Certificate 6' },
-  { src: media.image31, alt: 'Certificate 7' },
-  { src: media.image31, alt: 'Certificate 8' },
-  { src: media.image31, alt: 'Certificate 9' },
-  { src: media.image31, alt: 'Certificate 10' },
-  { src: media.image31, alt: 'Certificate 11' },
-  { src: media.image31, alt: 'Certificate 12' },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -167,7 +126,6 @@ const AboutPage = () => {
   const _heroRef = useScrollReveal({ y: 40, duration: 0.8 });
   const credentialsRef = useStaggerReveal({ stagger: 0.08, y: 40 });
   const certsRef = useStaggerReveal({ stagger: 0.08, y: 40 });
-  const certImagesRef = useStaggerReveal({ stagger: 0.06, y: 40 });
   const missionRef = useStaggerReveal({ stagger: 0.15, y: 50 });
   const ctaRef = useScrollReveal({ y: 50 });
 
@@ -182,7 +140,7 @@ const AboutPage = () => {
         <meta property="og:title" content="About Dr. Arman Hossain | Everyday Dental Surgery" />
         <meta
           property="og:description"
-          content="Senior Dental Surgeon specializing in Oral & Maxillofacial Surgery, Implant Dentistry, and Painless Procedures."
+          content="How a dental clinic's doctor page can look. The doctor on this page is sample content."
         />
       </Helmet>
 
@@ -231,7 +189,7 @@ const AboutPage = () => {
 
             {/* badge */}
             <motion.div variants={fadeUp} custom={2} className="mb-8">
-              <Badge variant="gold">SENIOR DENTAL SURGEON</Badge>
+              <Badge variant="gold">{t({ en: 'DENTAL SURGEON · SAMPLE PROFILE', bn: 'ডেন্টাল সার্জন · নমুনা প্রোফাইল' })}</Badge>
             </motion.div>
 
             {/* credentials */}
@@ -269,8 +227,8 @@ const AboutPage = () => {
             <Quote size={48} className="absolute top-6 right-6 text-gold/20" />
             <p className="font-heading text-lg md:text-xl text-navy leading-relaxed mb-4">
               {t({
-                en: '"Rooted in a Patient-First philosophy, I am committed to pioneering painless surgery. Every patient deserves dignity, comfort, and world-class care."',
-                bn: '"রোগী-প্রথম দর্শনে প্রোথিত, আমি ব্যথাহীন সার্জারির পথিকৃৎ হতে প্রতিশ্রুতিবদ্ধ। প্রতিটি রোগী মর্যাদা, আরাম এবং বিশ্বমানের যত্ন পাওয়ার যোগ্য।"',
+                en: '"I say what I see, what I would do and what it costs. Then you decide."',
+                bn: '"আমি কী দেখছি, কী করতে চাই আর কত খরচ হবে, সব আগে বলি। তারপর সিদ্ধান্ত আপনার।"',
               })}
             </p>
             <p className="text-gray text-sm font-medium">
@@ -290,8 +248,8 @@ const AboutPage = () => {
           <SectionHeading
             title="Career Timeline"
             titleBn="ক্যারিয়ার টাইমলাইন"
-            subtitle="A journey of dedication, learning, and excellence"
-            subtitleBn="নিষ্ঠা, শিক্ষা এবং শ্রেষ্ঠত্বের যাত্রা"
+            subtitle="A sample. A clinic tells the story of its own doctor here."
+            subtitleBn="নমুনা। ক্লিনিক এখানে নিজের ডাক্তারের কথা বলবে।"
           />
 
           <div className="relative max-w-4xl mx-auto">
@@ -349,21 +307,21 @@ const AboutPage = () => {
         <DentalBackground count={32} density="dense" />
         <div className="container mx-auto px-4">
           <SectionHeading
-            title="Certifications & Credentials"
-            titleBn="সার্টিফিকেশন ও প্রমাণপত্র"
-            subtitle="Internationally recognized qualifications"
-            subtitleBn="আন্তর্জাতিকভাবে স্বীকৃত যোগ্যতা"
+            title="Areas of Training"
+            titleBn="প্রশিক্ষণের ক্ষেত্র"
+            subtitle="What a doctor page can list"
+            subtitleBn="ডাক্তারের পাতায় যা দেখানো যায়"
           />
 
           <div
             ref={certsRef}
             className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto"
           >
-            {certifications.map((cert) => {
-              const Icon = cert.icon;
+            {trainingAreas.map((area) => {
+              const Icon = area.icon;
               return (
                 <TiltCard
-                  key={cert.label}
+                  key={area.en}
                   intensity={12}
                   className="bg-white rounded-2xl p-5 md:p-6 flex flex-col items-center text-center shadow-sm border border-gray-100 hover:shadow-lg hover:border-teal/30 transition-all"
                 >
@@ -371,7 +329,7 @@ const AboutPage = () => {
                     <Icon size={28} className="text-teal" />
                   </div>
                   <span className="font-heading font-semibold text-navy text-sm md:text-base">
-                    {cert.label}
+                    {t(area)}
                   </span>
                 </TiltCard>
               );
@@ -411,42 +369,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* =================== CERTIFICATE GALLERY =================== */}
-      <section className="py-16 md:py-24 bg-offwhite">
-        <div className="container mx-auto px-4">
-          <SectionHeading
-            title="Certificates & Diplomas"
-            titleBn="সার্টিফিকেট ও ডিপ্লোমা"
-            subtitle="Internationally recognized qualifications and training"
-            subtitleBn="আন্তর্জাতিকভাবে স্বীকৃত যোগ্যতা ও প্রশিক্ষণ"
-          />
-          <div
-            ref={certImagesRef}
-            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 max-w-6xl mx-auto"
-          >
-            {certificateImages.map((cert, i) => (
-              <motion.div
-                key={i}
-                whileHover={{ scale: 1.05, zIndex: 10 }}
-                className="relative rounded-xl overflow-hidden shadow-md border border-gray-200 bg-white cursor-pointer group"
-              >
-                <img
-                  src={cert.src}
-                  alt={cert.alt}
-                  width={600}
-                  height={400}
-                  className="w-full h-48 md:h-56 object-cover group-hover:brightness-110 transition-all duration-300"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3">
-                  <span className="text-white text-xs font-semibold">{cert.alt}</span>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Running tooth before CTA */}
       <RunningTooth direction="left" speed={11} size={45} className="bg-[#050d1a]" />
 
@@ -463,8 +385,8 @@ const AboutPage = () => {
               </h2>
               <p className="text-gray-400 text-lg mb-8 max-w-xl">
                 {t({
-                  en: 'Book your appointment today and experience world-class dental care.',
-                  bn: 'আজই আপনার অ্যাপয়েন্টমেন্ট বুক করুন এবং বিশ্বমানের দন্ত চিকিৎসা অনুভব করুন।',
+                  en: 'Go through the booking step by step. No data is sent.',
+                  bn: 'বুকিংয়ের ধাপগুলো ঘুরে দেখুন। কোনো তথ্য পাঠানো হয় না।',
                 })}
               </p>
               <MagneticButton to="/appointment" glow sparkle className="bg-teal text-white font-heading font-semibold rounded-xl px-8 py-4 text-lg shadow-2xl shadow-teal/20 hover:shadow-teal/40 hover:bg-teal-400 transition-all inline-flex items-center gap-2">

@@ -12,7 +12,6 @@ import {
   Megaphone,
   HandHeart,
   ArrowRight,
-  CheckCircle2,
   Quote,
   X,
   ChevronLeft,
@@ -50,10 +49,9 @@ const programs = [
     image: PHOTOS.camp,
     title: { en: 'Free Dental Checkup Camp', bn: 'বিনামূল্যে ডেন্টাল চেকআপ ক্যাম্প' },
     desc: {
-      en: 'We organize free dental screening and checkup camps in underserved communities across Dhaka, providing oral health assessment and basic treatment advice to hundreds of patients who cannot afford regular dental care.',
-      bn: 'আমরা ঢাকার সুবিধাবঞ্চিত সম্প্রদায়ে বিনামূল্যে ডেন্টাল স্ক্রিনিং ও চেকআপ ক্যাম্প আয়োজন করি, যেখানে শত শত রোগী যারা নিয়মিত ডেন্টাল কেয়ার বহন করতে পারেন না তাদের মৌখিক স্বাস্থ্য মূল্যায়ন ও মৌলিক চিকিৎসা পরামর্শ প্রদান করা হয়।',
+      en: 'We organize free dental screening and checkup camps in underserved communities across Dhaka, with an oral health check and basic treatment advice for people who cannot afford regular dental care.',
+      bn: 'আমরা ঢাকার সুবিধাবঞ্চিত সম্প্রদায়ে বিনামূল্যে ডেন্টাল স্ক্রিনিং ও চেকআপ ক্যাম্প আয়োজন করি, যেখানে নিয়মিত ডেন্টাল কেয়ারের খরচ বহন করতে না পারা মানুষের মুখ ও দাঁত দেখা হয় এবং মৌলিক চিকিৎসা পরামর্শ দেওয়া হয়।',
     },
-    stats: { en: '500+ patients served', bn: '৫০০+ রোগী সেবা পেয়েছেন' },
     color: 'bg-teal/10 text-teal',
     accent: 'border-teal',
   },
@@ -65,7 +63,6 @@ const programs = [
       en: 'Our team visits local schools to teach children proper brushing techniques, the importance of oral hygiene, and provides free fluoride treatment. Building healthy habits from childhood is the key to lifelong dental health.',
       bn: 'আমাদের দল স্থানীয় স্কুলগুলোতে গিয়ে শিশুদের সঠিক ব্রাশিং কৌশল, মৌখিক স্বাস্থ্যবিধির গুরুত্ব শেখায় এবং বিনামূল্যে ফ্লোরাইড ট্রিটমেন্ট প্রদান করে। শৈশব থেকে স্বাস্থ্যকর অভ্যাস গড়ে তোলাই আজীবন ডেন্টাল স্বাস্থ্যের চাবিকাঠি।',
     },
-    stats: { en: '10+ schools reached', bn: '১০+ স্কুলে পৌঁছানো হয়েছে' },
     color: 'bg-gold/10 text-gold',
     accent: 'border-gold',
   },
@@ -77,7 +74,6 @@ const programs = [
       en: 'Regular awareness campaigns on oral cancer prevention, early detection signs, and the dangers of tobacco and betel nut. Early screening saves lives — we provide free oral cancer screening at our camps.',
       bn: 'মুখের ক্যান্সার প্রতিরোধ, প্রাথমিক সনাক্তকরণ চিহ্ন এবং তামাক ও সুপারির বিপদ সম্পর্কে নিয়মিত সচেতনতা অভিযান। প্রাথমিক স্ক্রিনিং জীবন বাঁচায় — আমরা আমাদের ক্যাম্পে বিনামূল্যে মুখের ক্যান্সার স্ক্রিনিং প্রদান করি।',
     },
-    stats: { en: '1,000+ people educated', bn: '১,০০০+ মানুষকে শিক্ষিত করা হয়েছে' },
     color: 'bg-red-500/10 text-red-500',
     accent: 'border-red-400',
   },
@@ -89,7 +85,6 @@ const programs = [
       en: 'We believe quality dental care should be accessible to everyone. Our subsidized treatment program offers significantly reduced fees for patients who demonstrate financial need, ensuring no one suffers due to inability to pay.',
       bn: 'আমরা বিশ্বাস করি মানসম্পন্ন ডেন্টাল কেয়ার সবার জন্য সুলভ হওয়া উচিত। আমাদের ভর্তুকি চিকিৎসা কর্মসূচি আর্থিক প্রয়োজন প্রদর্শনকারী রোগীদের জন্য উল্লেখযোগ্যভাবে হ্রাসকৃত ফি প্রদান করে।',
     },
-    stats: { en: '200+ patients helped', bn: '২০০+ রোগীকে সাহায্য করা হয়েছে' },
     color: 'bg-purple-500/10 text-purple-500',
     accent: 'border-purple-400',
   },
@@ -101,7 +96,6 @@ const programs = [
       en: 'Dr. Rafi mentors dental interns and fresh graduates, sharing clinical expertise in implantology, endodontics, and oral surgery. Building the next generation of skilled dentists in Bangladesh is part of our mission.',
       bn: 'ডা. রফি ডেন্টাল ইন্টার্ন এবং সদ্য স্নাতকদের মেন্টরিং করেন, ইমপ্লান্টোলজি, এন্ডোডন্টিক্স এবং ওরাল সার্জারিতে ক্লিনিক্যাল দক্ষতা শেয়ার করেন।',
     },
-    stats: { en: '15+ interns mentored', bn: '১৫+ ইন্টার্নকে মেন্টরিং করা হয়েছে' },
     color: 'bg-blue-500/10 text-blue-500',
     accent: 'border-blue-400',
   },
@@ -113,17 +107,9 @@ const programs = [
       en: 'As part of our commitment to community health beyond dentistry, we organize annual blood donation drives in partnership with local hospitals and blood banks, encouraging our staff and patients to contribute.',
       bn: 'দন্তচিকিৎসার বাইরে সম্প্রদায় স্বাস্থ্যের প্রতি আমাদের প্রতিশ্রুতির অংশ হিসাবে, আমরা স্থানীয় হাসপাতাল ও ব্লাড ব্যাংকের সাথে অংশীদারিত্বে বার্ষিক রক্তদান কর্মসূচি আয়োজন করি।',
     },
-    stats: { en: '100+ units collected', bn: '১০০+ ইউনিট সংগৃহীত' },
     color: 'bg-rose-500/10 text-rose-500',
     accent: 'border-rose-400',
   },
-];
-
-const impactStats = [
-  { number: '500+', label: { en: 'Free Checkups Given', bn: 'বিনামূল্যে চেকআপ প্রদান' } },
-  { number: '10+', label: { en: 'Schools Visited', bn: 'স্কুল পরিদর্শন' } },
-  { number: '1,000+', label: { en: 'People Educated', bn: 'মানুষ শিক্ষিত' } },
-  { number: '15+', label: { en: 'Interns Mentored', bn: 'ইন্টার্ন মেন্টরিং' } },
 ];
 
 const galleryImages = [
@@ -138,16 +124,16 @@ const galleryImages = [
 const upcomingEvents = [
   {
     title: { en: 'Free Dental Camp — Kamrangirchar', bn: 'বিনামূল্যে ডেন্টাল ক্যাম্প — কামরাঙ্গীরচর' },
-    date: { en: 'April 2026', bn: 'এপ্রিল ২০২৬' },
+    date: { en: 'February', bn: 'ফেব্রুয়ারি' },
     desc: {
-      en: 'Free dental screening, basic treatment, and oral hygiene kits for 200+ residents.',
-      bn: '২০০+ বাসিন্দার জন্য বিনামূল্যে ডেন্টাল স্ক্রিনিং, মৌলিক চিকিৎসা এবং ওরাল হাইজিন কিট।',
+      en: 'Free dental screening, basic treatment, and oral hygiene kits for residents.',
+      bn: 'বাসিন্দাদের জন্য বিনামূল্যে ডেন্টাল স্ক্রিনিং, মৌলিক চিকিৎসা এবং ওরাল হাইজিন কিট।',
     },
     image: media.image16,
   },
   {
     title: { en: 'World Oral Health Day Celebration', bn: 'বিশ্ব মৌখিক স্বাস্থ্য দিবস উদযাপন' },
-    date: { en: 'March 2027', bn: 'মার্চ ২০২৭' },
+    date: { en: 'March', bn: 'মার্চ' },
     desc: {
       en: 'School visits, awareness rally, and free oral cancer screening across 5 locations in Dhaka.',
       bn: 'স্কুল পরিদর্শন, সচেতনতা র‍্যালি এবং ঢাকার ৫টি স্থানে বিনামূল্যে মুখের ক্যান্সার স্ক্রিনিং।',
@@ -176,7 +162,6 @@ const fadeUp = {
 const CommunityPage = () => {
   const { t } = useLanguage();
   const heroRef = useScrollReveal({ y: 40, duration: 0.8 });
-  const statsRef = useStaggerReveal({ stagger: 0.1, y: 40 });
   const galleryRef = useStaggerReveal({ stagger: 0.08, y: 40 });
   const ctaRef = useScrollReveal({ y: 50 });
 
@@ -189,8 +174,8 @@ const CommunityPage = () => {
         <meta
           name="description"
           content={t({
-            en: 'Everyday Dental Surgery gives back through free dental camps, school programs, oral cancer awareness, and subsidized care for low-income patients in Dhaka.',
-            bn: 'এভরিডে ডেন্টাল সার্জারি বিনামূল্যে ডেন্টাল ক্যাম্প, স্কুল কর্মসূচি, মুখের ক্যান্সার সচেতনতা এবং ঢাকায় স্বল্প আয়ের রোগীদের জন্য ভর্তুকি সেবার মাধ্যমে সম্প্রদায়কে ফিরিয়ে দেয়।',
+            en: 'How a dental clinic can show free camps, school visits and awareness days. The programmes, pictures and dates are samples.',
+            bn: 'একটি ডেন্টাল ক্লিনিক বিনামূল্যে ক্যাম্প, স্কুল পরিদর্শন ও সচেতনতা দিবস যেভাবে দেখাতে পারে। কর্মসূচি, ছবি ও তারিখ নমুনা।',
           })}
         />
       </Helmet>
@@ -217,38 +202,10 @@ const CommunityPage = () => {
             </h1>
             <p className="text-gray-300 text-lg md:text-xl max-w-xl">
               {t({
-                en: 'Beyond clinical excellence, we are committed to improving oral health across Bangladesh through free camps, education, and community programs.',
-                bn: 'ক্লিনিক্যাল শ্রেষ্ঠত্বের বাইরে, আমরা বিনামূল্যে ক্যাম্প, শিক্ষা এবং সম্প্রদায় কর্মসূচির মাধ্যমে সমগ্র বাংলাদেশে মৌখিক স্বাস্থ্যের উন্নতিতে প্রতিশ্রুতিবদ্ধ।',
+                en: 'How a clinic can show its community work: free camps, school visits and awareness days. The programmes, pictures and dates on this page are samples.',
+                bn: 'একটি ক্লিনিক তার সামাজিক কাজ যেভাবে দেখাতে পারে: বিনামূল্যে ক্যাম্প, স্কুল পরিদর্শন ও সচেতনতা দিবস। এই পাতার কর্মসূচি, ছবি ও তারিখ নমুনা।',
               })}
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Impact Stats with bg image ── */}
-      <section className="relative py-16 md:py-20 bg-navy overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <img
-            src={media.image10}
-            alt=""
-            className="w-full h-full object-cover"
-          />
-        </div>
-        <div className="container mx-auto px-4 relative z-10">
-          <div ref={statsRef} className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            {impactStats.map((stat, i) => (
-              <motion.div
-                key={i}
-                variants={fadeUp}
-                custom={i}
-                className="text-center"
-              >
-                <div className="text-3xl md:text-5xl font-heading font-bold text-teal mb-2">
-                  {stat.number}
-                </div>
-                <div className="text-gray-300 text-sm md:text-base">{t(stat.label)}</div>
-              </motion.div>
-            ))}
           </div>
         </div>
       </section>
@@ -298,13 +255,9 @@ const CommunityPage = () => {
                     <h3 className="font-heading text-2xl md:text-3xl font-bold text-navy mb-4">
                       {t(program.title)}
                     </h3>
-                    <p className="text-gray leading-relaxed mb-5">
+                    <p className="text-gray leading-relaxed">
                       {t(program.desc)}
                     </p>
-                    <div className="flex items-center gap-2 text-teal font-semibold">
-                      <CheckCircle2 size={20} />
-                      {t(program.stats)}
-                    </div>
                   </div>
                 </motion.div>
               );
@@ -319,8 +272,8 @@ const CommunityPage = () => {
           <SectionHeading
             title="Moments from the Field"
             titleBn="মাঠ থেকে মুহূর্ত"
-            subtitle="Snapshots of our community work in action"
-            subtitleBn="আমাদের সম্প্রদায় কাজের স্ন্যাপশট"
+            subtitle="Stock photos. A clinic shows its own pictures here."
+            subtitleBn="স্টক ফটো। ক্লিনিক এখানে নিজের ছবি দেখাবে।"
           />
 
           <div ref={galleryRef} className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
@@ -425,13 +378,13 @@ const CommunityPage = () => {
               <Quote size={48} className="absolute top-4 right-4 text-teal/10" />
               <p className="font-heading text-lg md:text-xl text-navy leading-relaxed mb-4">
                 {t({
-                  en: '"A healthy smile should never be a privilege. As dentists, we have a responsibility to reach those who need us most — in schools, in underserved communities, and in every corner of our city."',
-                  bn: '"একটি সুস্থ হাসি কখনো বিশেষ সুবিধা হওয়া উচিত নয়। দন্ত চিকিৎসক হিসেবে, আমাদের দায়িত্ব যারা আমাদের সবচেয়ে বেশি প্রয়োজন তাদের কাছে পৌঁছানো — স্কুলে, সুবিধাবঞ্চিত সম্প্রদায়ে এবং আমাদের শহরের প্রতিটি কোণায়।"',
+                  en: '"A check-up at school takes ten minutes. It can save a child a lot of pain."',
+                  bn: '"স্কুলে একটি চেকআপে দশ মিনিট লাগে। তাতে একটি শিশুর অনেক কষ্ট বাঁচতে পারে।"',
                 })}
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-teal flex items-center justify-center text-white font-heading font-bold text-sm">
-                  DS
+                  AH
                 </div>
                 <div>
                   <p className="text-navy font-heading font-bold text-sm">
@@ -451,8 +404,8 @@ const CommunityPage = () => {
           <SectionHeading
             title="Upcoming Events"
             titleBn="আসন্ন ইভেন্ট"
-            subtitle="Join us in making a difference"
-            subtitleBn="পরিবর্তন আনতে আমাদের সাথে যোগ দিন"
+            subtitle="Sample events. A clinic announces its own here."
+            subtitleBn="নমুনা ইভেন্ট। ক্লিনিক এখানে নিজের ইভেন্ট জানাবে।"
           />
 
           <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
@@ -491,19 +444,19 @@ const CommunityPage = () => {
         <div className="container mx-auto px-4 text-center">
           <div ref={ctaRef}>
             <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
-              {t({ en: 'Want to Support Our Mission?', bn: 'আমাদের মিশন সমর্থন করতে চান?' })}
+              {t({ en: 'Questions About a Treatment?', bn: 'কোনো চিকিৎসা নিয়ে প্রশ্ন আছে?' })}
             </h2>
             <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">
               {t({
-                en: 'Whether you want to volunteer at a camp, sponsor a patient, or partner with us — we welcome your support.',
-                bn: 'আপনি ক্যাম্পে স্বেচ্ছাসেবক হতে চান, একজন রোগীর স্পনসর করতে চান, বা আমাদের সাথে অংশীদার হতে চান — আমরা আপনার সমর্থনকে স্বাগত জানাই।',
+                en: 'Each treatment page shows what happens, how long it takes and what it costs.',
+                bn: 'প্রতিটি চিকিৎসার পাতায় কী হয়, কত সময় লাগে আর কত খরচ হয়, তা দেখানো আছে।',
               })}
             </p>
             <MagneticButton
-              to="/contact"
+              to="/services"
               className="bg-white text-teal font-heading font-semibold rounded-xl px-8 py-4 text-lg shadow-lg hover:bg-gray-50 transition-colors inline-flex items-center gap-2"
             >
-              {t({ en: 'Get in Touch', bn: 'যোগাযোগ করুন' })}
+              {t({ en: 'See the Treatments', bn: 'চিকিৎসাগুলো দেখুন' })}
               <ArrowRight size={20} />
             </MagneticButton>
           </div>

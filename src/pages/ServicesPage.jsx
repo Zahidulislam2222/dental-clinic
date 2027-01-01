@@ -86,7 +86,7 @@ const services = [
     slug: 'dental-implants', icon: 'CircleDot',
     image: media.image29,
     title: { en: 'Dental Implants', bn: 'ডেন্টাল ইমপ্লান্ট' },
-    desc: { en: 'Permanent tooth replacement with titanium implants. UCLA-trained expertise for single tooth to full mouth rehabilitation.', bn: 'টাইটানিয়াম ইমপ্লান্ট দিয়ে স্থায়ী দাঁত প্রতিস্থাপন। UCLA-প্রশিক্ষিত দক্ষতা।' },
+    desc: { en: 'Permanent tooth replacement with titanium implants. For one tooth, several teeth or a whole jaw.', bn: 'টাইটানিয়াম ইমপ্লান্ট দিয়ে স্থায়ী দাঁত প্রতিস্থাপন। একটি দাঁত, কয়েকটি দাঁত বা পুরো চোয়ালের জন্য।' },
   },
   {
     slug: 'orthodontics-braces-aligners', icon: 'GitBranch',
@@ -165,7 +165,7 @@ const ServicesPage = () => {
         </title>
         <meta
           name="description"
-          content="Explore 14+ dental services at Everyday Dental Surgery — from preventive care and root canals to dental implants, orthodontics, cosmetic dentistry, and laser treatments."
+          content="Explore 14 dental services at Everyday Dental Surgery — from preventive care and root canals to dental implants, orthodontics, cosmetic dentistry, and laser treatments."
         />
         <meta property="og:title" content="Our Dental Services | Everyday Dental Surgery" />
         <meta

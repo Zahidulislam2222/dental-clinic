@@ -11,14 +11,13 @@ import {
   Accessibility, Zap,
   ArrowRight, ArrowLeft, Check,
   Calendar, Clock, User, Phone, Mail, FileText,
-  MessageCircle, Home, Download, Edit3,
+  Home, Download, Edit3,
   CreditCard, Wallet, Building2, Stethoscope,
   ChevronRight, AlertCircle, CheckCircle,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { api } from '../utils/emailService';
 import { checkRateLimit, formatCooldown } from '../utils/rateLimit';
-import CONTACT from '../config/contact';
 import PageTransition from '../components/ui/PageTransition';
 
 /* ------------------------------------------------------------------ */
@@ -92,15 +91,13 @@ const paymentMethods = [
     id: 'bkash',
     name: 'bKash',
     color: '#E2136E',
-    number: '01712-345678',
-    instruction: { en: 'Send payment to 01712-345678 (Personal). Use your name as reference.', bn: '01712-345678 (পার্সোনাল) এ পেমেন্ট পাঠান। আপনার নাম রেফারেন্স হিসাবে ব্যবহার করুন।' },
+    instruction: { en: "The clinic's own bKash number stands here. Nothing is paid on this site.", bn: 'এখানে ক্লিনিকের নিজের বিকাশ নম্বর থাকে। এই সাইটে কোনো টাকা নেওয়া হয় না।' },
   },
   {
     id: 'nagad',
     name: 'Nagad',
     color: '#F6921E',
-    number: '01712-345678',
-    instruction: { en: 'Send payment to 01712-345678. Use your name as reference.', bn: '01712-345678 এ পেমেন্ট পাঠান। আপনার নাম রেফারেন্স হিসাবে ব্যবহার করুন।' },
+    instruction: { en: "The clinic's own Nagad number stands here. Nothing is paid on this site.", bn: 'এখানে ক্লিনিকের নিজের নগদ নম্বর থাকে। এই সাইটে কোনো টাকা নেওয়া হয় না।' },
   },
   {
     id: 'card',
@@ -287,13 +284,6 @@ const AppointmentPage = () => {
     a.download = `appointment-${bookingRef}.ics`;
     a.click();
     URL.revokeObjectURL(url);
-  };
-
-  const whatsappLink = () => {
-    const fv = getValues();
-    const payStatus = bookingMode === 'pre-payment' ? `\nPayment: ${selectedPayment?.toUpperCase()} (TxnID: ${transactionId})` : '\nPayment: At Clinic';
-    const message = `Hello! I've booked an appointment.\n\nRef: ${bookingRef}\nType: ${bookingMode}\nService: ${bookingMode === 'consultation-first' ? 'Consultation' : t(selectedService?.title)}\nDate: ${selectedDate ? formatDateShort(new Date(selectedDate)).full : ''}\nTime: ${selectedTime}\nName: ${fv.name}\nPhone: ${fv.phone}${payStatus}`;
-    return `https://wa.me/${CONTACT.phoneRaw}?text=${encodeURIComponent(message)}`;
   };
 
   /* ---- Navigation buttons helper ---- */
@@ -618,7 +608,7 @@ const AppointmentPage = () => {
               pattern: { value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i, message: t({ en: 'Enter a valid email', bn: 'একটি বৈধ ইমেইল লিখুন' }) },
             })}
             className={`w-full px-4 py-3 rounded-xl border-2 ${errors.email ? 'border-red-400' : 'border-gray-200 focus:border-teal'} outline-none transition-colors bg-white text-navy`}
-            placeholder="your@email.com"
+            placeholder="name@example.com"
           />
           {errors.email && <p className="text-red-500 text-xs mt-1">{errors.email.message}</p>}
         </div>
@@ -676,9 +666,6 @@ const AppointmentPage = () => {
                     <h3 className="font-heading font-bold text-navy">
                       {typeof method.name === 'string' ? method.name : t(method.name)}
                     </h3>
-                    {method.number && (
-                      <p className="text-teal font-semibold text-sm">{method.number}</p>
-                    )}
                   </div>
                 </div>
                 <div className={`w-6 h-6 rounded-full border-2 flex items-center justify-center ${
@@ -1027,17 +1014,6 @@ const AppointmentPage = () => {
             <Download size={18} />
             {t({ en: 'Add to Calendar', bn: 'ক্যালেন্ডারে যোগ করুন' })}
           </motion.button>
-          <motion.a
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-heading font-semibold px-5 py-3 rounded-xl inline-flex items-center justify-center gap-2 bg-green-500 text-white hover:bg-green-600 shadow-lg transition-all"
-          >
-            <MessageCircle size={18} />
-            {t({ en: 'WhatsApp Confirmation', bn: 'হোয়াটসঅ্যাপ নিশ্চিতকরণ' })}
-          </motion.a>
         </div>
 
         <div className="mt-6">

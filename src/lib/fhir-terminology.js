@@ -166,8 +166,8 @@ export const APPOINTMENT_STATUS = {
 
 // ── FHIR Identifier Systems ──
 export const IDENTIFIER_SYSTEMS = {
-  clinicPatient:  'https://everyday-dental-surgery.com/patient-id',
-  clinicRef:      'https://everyday-dental-surgery.com/ref-number',
+  clinicPatient:  'https://clinic.example/patient-id',
+  clinicRef:      'https://clinic.example/ref-number',
   snomedCt:       'http://snomed.info/sct',
   icd10:          'http://hl7.org/fhir/sid/icd-10-cm',
   orgType:        'http://terminology.hl7.org/CodeSystem/organization-type',

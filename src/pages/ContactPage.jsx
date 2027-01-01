@@ -7,12 +7,10 @@ import {
   Phone,
   Mail,
   Clock,
-  MessageCircle,
+  Calendar,
+  UserRound,
   Navigation,
   Send,
-  Facebook,
-  Youtube,
-  Linkedin,
   MapPinned,
   Building2,
   Landmark,
@@ -23,6 +21,7 @@ import {
 import { useForm } from 'react-hook-form';
 import toast from 'react-hot-toast';
 import { useLanguage } from '../context/LanguageContext';
+import CONTACT from '../config/contact';
 import { api } from '../utils/emailService';
 import { checkRateLimit, formatCooldown } from '../utils/rateLimit';
 import PageTransition from '../components/ui/PageTransition';
@@ -58,30 +57,27 @@ const contactCards = [
   {
     icon: MapPin,
     title: { en: 'Our Address', bn: 'আমাদের ঠিকানা' },
-    detail: {
-      en: '123/A, Greenview Plaza (3rd Floor), Mirpur Road, Dhanmondi, Dhaka',
-      bn: 'গ্রিনভিউ প্লাজা (৩য় তলা), ১২৩/এ মিরপুর রোড, ধানমন্ডি, ঢাকা',
-    },
+    detail: CONTACT.address,
     href: 'https://maps.google.com/?q=23.7461,90.3742',
   },
   {
     icon: Phone,
     title: { en: 'Phone', bn: 'ফোন' },
-    detail: { en: '+880 1712-345678', bn: '+৮৮০ ১৭১২-৩৪৫৬৭৮' },
-    href: 'tel:+8801712345678',
+    detail: CONTACT.phone,
+    href: null,
   },
   {
     icon: Mail,
     title: { en: 'Email', bn: 'ইমেইল' },
-    detail: { en: 'info@example-dental.com', bn: 'info@example-dental.com' },
-    href: 'mailto:info@example-dental.com',
+    detail: { en: CONTACT.email, bn: CONTACT.email },
+    href: null,
   },
   {
     icon: Clock,
     title: { en: 'Working Hours', bn: 'কর্মঘণ্টা' },
     detail: {
-      en: 'Sat–Thu: 5:00 PM – 9:00 PM | Fri: Closed',
-      bn: 'শনি–বৃহস্পতি: ৫:০০ PM – ৯:০০ PM | শুক্রবার: বন্ধ',
+      en: `${CONTACT.hours.en} | ${CONTACT.closed.en}`,
+      bn: `${CONTACT.hours.bn} | ${CONTACT.closed.bn}`,
     },
     href: null,
   },
@@ -89,16 +85,16 @@ const contactCards = [
 
 const quickActions = [
   {
-    icon: MessageCircle,
-    label: { en: 'WhatsApp Chat', bn: 'হোয়াটসঅ্যাপ চ্যাট' },
-    href: 'https://wa.me/8801712345678',
-    color: 'bg-green-500 hover:bg-green-600',
+    icon: Calendar,
+    label: { en: 'Book a Visit', bn: 'ভিজিট বুক করুন' },
+    href: '/appointment',
+    color: 'bg-teal hover:bg-teal-600',
   },
   {
-    icon: Phone,
-    label: { en: 'Call Now', bn: 'এখনই কল করুন' },
-    href: 'tel:+8801712345678',
-    color: 'bg-teal hover:bg-teal-600',
+    icon: UserRound,
+    label: { en: 'Sample Patient Journey', bn: 'নমুনা রোগীর অভিজ্ঞতা' },
+    href: '/experience',
+    color: 'bg-green-700 hover:bg-green-800',
   },
   {
     icon: Navigation,
@@ -119,23 +115,17 @@ const serviceOptions = [
   { value: 'other', label: { en: 'Other', bn: 'অন্যান্য' } },
 ];
 
-const socialLinks = [
-  { icon: Facebook, label: 'Facebook', href: 'https://www.facebook.com/example-dental' },
-  { icon: Youtube, label: 'YouTube', href: 'https://www.youtube.com/@example-dental' },
-  { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/company/example-dental' },
-];
-
 const directionsEN = [
-  { icon: MapPinned, text: 'Address: 123/A, Greenview Plaza (3rd Floor), Mirpur Road, Dhanmondi, Dhaka' },
+  { icon: MapPinned, text: `Address: ${CONTACT.address.en}` },
   { icon: Building2, text: 'Near Dhanmondi Lake' },
-  { icon: Landmark, text: 'Above Standard Bank' },
+  { icon: Landmark, text: 'Third floor, lift on the left' },
   { icon: ArrowRight, text: 'From Dhanmondi 27, towards Jigatala' },
 ];
 
 const directionsBN = [
-  { icon: MapPinned, text: 'ঠিকানা: গ্রিনভিউ প্লাজা (৩য় তলা), ১২৩/এ মিরপুর রোড, ধানমন্ডি' },
-  { icon: Building2, text: 'ইবনে সিনা ধানমন্ডিের ঠিক বিপরীতে' },
-  { icon: Landmark, text: 'স্ট্যান্ডার্ড ব্যাংকের উপরে অবস্থিত' },
+  { icon: MapPinned, text: `ঠিকানা: ${CONTACT.address.bn}` },
+  { icon: Building2, text: 'ধানমন্ডি লেকের কাছে' },
+  { icon: Landmark, text: '৩য় তলা, লিফট বাঁ দিকে' },
   { icon: ArrowRight, text: 'ধানমন্ডি ২৭ থেকে জিগাতলার দিকে' },
 ];
 
@@ -191,7 +181,7 @@ const ContactPage = () => {
         <title>Contact Us | Everyday Dental Surgery</title>
         <meta
           name="description"
-          content="Get in touch with Everyday Dental Surgery in Dhanmondi, Dhaka. Call +880 1712-345678 or visit us at Greenview Plaza, Mirpur Road. Open Sat-Thu 5-9 PM."
+          content="How a clinic's contact page can look: address, opening hours, directions and a message form in English and Bangla. Sample clinic site."
         />
         <meta property="og:title" content="Contact Us | Everyday Dental Surgery" />
         <meta
@@ -216,8 +206,8 @@ const ContactPage = () => {
             </h1>
             <p className="text-gray-200 text-lg md:text-xl">
               {t({
-                en: 'We\'re here to help you with all your dental needs. Reach out to us through any of the channels below.',
-                bn: 'আমরা আপনার সকল দন্ত চিকিৎসার প্রয়োজনে সাহায্য করতে এখানে আছি। নিচের যেকোনো মাধ্যমে আমাদের সাথে যোগাযোগ করুন।',
+                en: 'Address, opening hours and the way to the clinic. Phone and email are samples, so no message is delivered.',
+                bn: 'ঠিকানা, সময়সূচী ও ক্লিনিকে আসার পথ। ফোন ও ইমেইল নমুনা, তাই কোনো বার্তা পৌঁছায় না।',
               })}
             </p>
             <div className="mt-4 h-1 w-20 rounded-full bg-teal" />
@@ -235,8 +225,8 @@ const ContactPage = () => {
           <SectionHeading
             title="Contact Information"
             titleBn="যোগাযোগের তথ্য"
-            subtitle="Multiple ways to reach us"
-            subtitleBn="আমাদের সাথে যোগাযোগের একাধিক উপায়"
+            subtitle="Address, phone, email and hours"
+            subtitleBn="ঠিকানা, ফোন, ইমেইল ও সময়সূচী"
           />
 
           <div
@@ -250,7 +240,7 @@ const ContactPage = () => {
                   variants={fadeUp}
                   custom={i}
                   whileHover={{ y: -8, boxShadow: '0 20px 60px -15px rgba(0, 191, 166, 0.25)' }}
-                  className="bg-white rounded-2xl p-6 md:p-8 text-center shadow-sm border border-gray-100 h-full flex flex-col items-center cursor-pointer transition-all"
+                  className={`bg-white rounded-2xl p-6 md:p-8 text-center shadow-sm border border-gray-100 h-full flex flex-col items-center transition-all ${card.href ? 'cursor-pointer' : ''}`}
                 >
                   <div className="w-16 h-16 rounded-full bg-teal/10 flex items-center justify-center mb-5">
                     <Icon size={28} className="text-teal" />
@@ -401,7 +391,7 @@ const ContactPage = () => {
                     id="contact-email"
                     type="email"
                     className={inputBase}
-                    placeholder={t({ en: 'your@email.com', bn: 'your@email.com' })}
+                    placeholder={t({ en: 'name@example.com', bn: 'name@example.com' })}
                     aria-invalid={errors.email ? 'true' : undefined}
                     {...register('email', {
                       pattern: {
@@ -505,18 +495,18 @@ const ContactPage = () => {
             title="Find Us on the Map"
             titleBn="মানচিত্রে আমাদের খুঁজুন"
             subtitle="Located in the heart of Dhanmondi, Dhaka"
-            subtitleBn="ঢাকার ধানমন্ডিের কেন্দ্রস্থলে অবস্থিত"
+            subtitleBn="ঢাকার ধানমন্ডির কেন্দ্রস্থলে অবস্থিত"
           />
 
           <div
             ref={mapRef}
             className="max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-xl border border-gray-100"
           >
-            <p className="p-8 text-center">Sample location, not a real clinic address. No map is loaded automatically.</p>
+            <p className="p-8 text-center">{t({ en: 'Sample location, not a real clinic address. No map is loaded automatically.', bn: 'এটি নমুনা ঠিকানা, বাস্তব কোনো ক্লিনিকের নয়। মানচিত্র নিজে থেকে লোড হয় না।' })}</p>
             {/* Fallback: Direct link to Google Maps */}
             <div className="bg-gray-50 p-4 text-center border-t border-gray-100">
               <a
-                href="https://www.google.com/maps/search/Example+Dental+Clinic+Dhanmondi+Dhaka/@23.7461,90.3742,17z"
+                href="https://maps.google.com/?q=23.7461,90.3742"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-teal font-semibold text-sm hover:underline inline-flex items-center gap-2"
@@ -594,54 +584,6 @@ const ContactPage = () => {
               </ul>
             </motion.div>
           </div>
-        </div>
-      </section>
-
-      {/* ======================== SOCIAL LINKS ============================= */}
-      <section className="relative py-16 md:py-24 text-white overflow-hidden">
-        <img
-          src={media.image45}
-          alt=""
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-teal/85" />
-        <div className="container mx-auto px-4 text-center relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
-              {t({ en: 'Follow Us on Social Media', bn: 'সোশ্যাল মিডিয়ায় আমাদের অনুসরণ করুন' })}
-            </h2>
-            <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">
-              {t({
-                en: 'Stay updated with dental tips, patient stories, and clinic news.',
-                bn: 'দন্ত চিকিৎসা টিপস, রোগীর গল্প এবং ক্লিনিকের খবরের সাথে আপডেট থাকুন।',
-              })}
-            </p>
-
-            <div className="flex items-center justify-center gap-4 md:gap-6">
-              {socialLinks.map((social, i) => {
-                const Icon = social.icon;
-                return (
-                  <motion.a
-                    key={i}
-                    whileHover={{ scale: 1.1, y: -4 }}
-                    whileTap={{ scale: 0.95 }}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center hover:bg-white/20 transition-all duration-300"
-                    aria-label={social.label}
-                  >
-                    <Icon size={28} />
-                  </motion.a>
-                );
-              })}
-            </div>
-          </motion.div>
         </div>
       </section>
     </PageTransition>

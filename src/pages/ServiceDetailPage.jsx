@@ -113,7 +113,7 @@ const servicesData = [
         'Virtually painless with modern anesthesia',
         'Can be completed in as little as one visit',
         'Prevents infection from spreading to other teeth',
-        '95%+ success rate with proper care',
+        'Can last for many years with good care',
         'Preserves natural appearance and chewing function',
       ],
       bn: [
@@ -121,7 +121,7 @@ const servicesData = [
         'আধুনিক অ্যানেস্থেসিয়ায় প্রায় ব্যথাহীন',
         'এক ভিজিটেই সম্পন্ন করা সম্ভব',
         'সংক্রমণ অন্য দাঁতে ছড়ানো থেকে রক্ষা করে',
-        'সঠিক যত্নে ৯৫%+ সাফল্যের হার',
+        'ভালো যত্নে অনেক বছর টিকতে পারে',
         'প্রাকৃতিক চেহারা এবং চিবানোর কার্যকারিতা সংরক্ষণ করে',
       ],
     },
@@ -144,12 +144,12 @@ const servicesData = [
     icon: 'CircleDot',
     title: { en: 'Dental Implants', bn: 'ডেন্টাল ইমপ্লান্ট' },
     desc: {
-      en: 'Permanent tooth replacement with titanium implants. UCLA-trained expertise for single tooth to full mouth rehabilitation.',
-      bn: 'টাইটানিয়াম ইমপ্লান্ট দিয়ে স্থায়ী দাঁত প্রতিস্থাপন। UCLA-প্রশিক্ষিত দক্ষতা।',
+      en: 'Permanent tooth replacement with titanium implants. For one tooth, several teeth or a whole jaw.',
+      bn: 'টাইটানিয়াম ইমপ্লান্ট দিয়ে স্থায়ী দাঁত প্রতিস্থাপন। একটি দাঁত, কয়েকটি দাঁত বা পুরো চোয়ালের জন্য।',
     },
     fullDescription: {
-      en: 'Dental implants are the gold standard for replacing missing teeth. A titanium post is surgically placed into the jawbone, acting as an artificial root. Once integrated with the bone (osseointegration), a custom-made crown is attached, creating a restoration that looks, feels, and functions like a natural tooth. Dr. Arman Hossain, trained at UCLA gIDE in implant dentistry, brings world-class expertise to every implant case — from single tooth replacements to full-arch All-on-4 rehabilitations.',
-      bn: 'ডেন্টাল ইমপ্লান্ট হলো হারিয়ে যাওয়া দাঁত প্রতিস্থাপনের সর্বোত্তম মান। একটি টাইটানিয়াম পোস্ট চোয়ালের হাড়ে অস্ত্রোপচারের মাধ্যমে স্থাপন করা হয়, যা কৃত্রিম মূল হিসেবে কাজ করে। হাড়ের সাথে সংযুক্ত হওয়ার পর (অসিওইন্টিগ্রেশন), একটি কাস্টম-মেড ক্রাউন সংযুক্ত করা হয়। ডা. আরমান হোসেন, UCLA gIDE-তে ইমপ্লান্ট ডেন্টিস্ট্রিতে প্রশিক্ষিত, প্রতিটি ইমপ্লান্ট কেসে বিশ্বমানের দক্ষতা নিয়ে আসেন।',
+      en: 'Dental implants are the gold standard for replacing missing teeth. A titanium post is surgically placed into the jawbone, acting as an artificial root. Once integrated with the bone (osseointegration), a custom-made crown is attached, creating a restoration that looks, feels, and functions like a natural tooth. Implants can replace one tooth, several teeth or all teeth of a jaw (All-on-4).',
+      bn: 'ডেন্টাল ইমপ্লান্ট হলো হারিয়ে যাওয়া দাঁত প্রতিস্থাপনের সর্বোত্তম মান। একটি টাইটানিয়াম পোস্ট চোয়ালের হাড়ে অস্ত্রোপচারের মাধ্যমে স্থাপন করা হয়, যা কৃত্রিম মূল হিসেবে কাজ করে। হাড়ের সাথে সংযুক্ত হওয়ার পর (অসিওইন্টিগ্রেশন), একটি কাস্টম-মেড ক্রাউন সংযুক্ত করা হয়। একটি দাঁত, কয়েকটি দাঁত বা পুরো চোয়ালের সব দাঁত (All-on-4) ইমপ্লান্ট দিয়ে প্রতিস্থাপন করা যায়।',
     },
     procedures: {
       en: [
@@ -178,7 +178,7 @@ const servicesData = [
         'Preserves jawbone and prevents bone loss',
         'No damage to adjacent healthy teeth',
         'Restores full chewing ability and confidence',
-        'Success rate of over 98% with proper care',
+        'Cleaned like a natural tooth, with regular check-ups',
       ],
       bn: [
         'স্থায়ী সমাধান — ইমপ্লান্ট সারাজীবন টিকতে পারে',
@@ -186,7 +186,7 @@ const servicesData = [
         'চোয়ালের হাড় সংরক্ষণ করে এবং হাড়ের ক্ষয় রোধ করে',
         'পাশের সুস্থ দাঁতের কোনো ক্ষতি হয় না',
         'সম্পূর্ণ চিবানোর ক্ষমতা এবং আত্মবিশ্বাস পুনরুদ্ধার করে',
-        'সঠিক যত্নে ৯৮%+ সাফল্যের হার',
+        'প্রাকৃতিক দাঁতের মতোই পরিষ্কার করা যায়, নিয়মিত চেকআপ দরকার',
       ],
     },
     recovery: {

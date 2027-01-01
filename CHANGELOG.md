@@ -2,6 +2,32 @@
 
 Notable changes to this project. Releases are identified by date.
 
+## 2027-01-01
+
+### Changed
+
+- The site no longer shows anything that could reach or describe a real person or business: phone, chat, mailbox and profile links, outside videos and the map search are gone. Hours, address and sample contacts have one owner, `src/config/contact.js`.
+- The doctor, course and community pages are plain sample pages. They name no institution, event, certificate or result.
+- The notice on every page follows the language of the page.
+
+### Fixed
+
+- Letters of the home page headline were cut off at the top (Bangla) and at the bottom (English).
+- On phones, three pages were wider than the screen until their cards had slid in.
+- Five of the six treatment cards on the home page led to "Service Not Found".
+
+### Added
+
+- `tests/automated/contacts.test.js`: no contact, outside link, doctor name, real title or invented result in the pages, in either language.
+- `tests/automated/links.test.js`: every link inside the site leads to a page that exists.
+- Browser tests for the headline, the page width on a phone and links that open a phone, a chat or a mailbox.
+
+## 2026-12-31
+
+### Changed
+
+- Removed rankings, patient numbers, ratings and other claims of a practice that does not exist. The numbers on the home page now count what the site holds.
+
 ## 2026-11-26
 
 ### Changed

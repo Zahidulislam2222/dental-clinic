@@ -12,7 +12,7 @@ import {
   CircleDot, Activity, GitBranch, Sparkles, Zap, Scissors,
   Monitor, Shield, Heart,
   CalendarPlus, ClipboardCheck, FileText, CheckCircle,
-  ChevronLeft, ChevronRight, Phone, Mail, ArrowRight, Play,
+  ChevronLeft, ChevronRight, Phone, Mail, ArrowRight,
   Stethoscope, ScanLine, HeartPulse,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
@@ -51,33 +51,27 @@ const testimonials = [
   { name: 'Salman Ahmed', nameBn: 'সালমান আহমেদ', treatment: 'Root Canal', treatmentBn: 'রুট ক্যানাল', rating: 5, text: "I was terrified of root canals but Dr. Rafi made it completely painless. Done in one visit! The clinic is modern and hygienic.", textBn: "আমি রুট ক্যানাল নিয়ে ভীত ছিলাম কিন্তু ডা. রফি এটিকে সম্পূর্ণ ব্যথাহীন করে দিলেন। এক ভিজিটেই সম্পন্ন!" },
   { name: 'Rashida Khatun', nameBn: 'রশিদা খাতুন', treatment: 'Dental Implant', treatmentBn: 'ডেন্টাল ইমপ্লান্ট', rating: 5, text: "After years with dentures, Dr. Arman gave me permanent implants. I can eat and smile with full confidence now.", textBn: "বছরের পর বছর ডেনচার ব্যবহারের পর, ডা. আরমান আমাকে স্থায়ী ইমপ্লান্ট দিয়েছেন।" },
   { name: 'Imran Chowdhury', nameBn: 'ইমরান চৌধুরী', treatment: 'Teeth Whitening', treatmentBn: 'দাঁত সাদাকরণ', rating: 5, text: "ZOOM whitening in just one session — my teeth are 5 shades brighter! Very professional staff and affordable pricing.", textBn: "মাত্র এক সেশনে ZOOM হোয়াইটেনিং — আমার দাঁত ৫ শেড উজ্জ্বল!" },
-  { name: 'Sabrina Alam', nameBn: 'সাবরিনা আলম', treatment: 'Braces', treatmentBn: 'ব্রেসেস', rating: 5, text: "Got ceramic braces from Dr. Rafi. The monthly adjustments are quick and painless. Already seeing amazing results!", textBn: "ডা. রফিের কাছ থেকে সিরামিক ব্রেসেস নিয়েছি। দারুণ ফলাফল!" },
+  { name: 'Sabrina Alam', nameBn: 'সাবরিনা আলম', treatment: 'Braces', treatmentBn: 'ব্রেসেস', rating: 5, text: "Got ceramic braces from Dr. Rafi. The monthly adjustments are quick and painless. Already seeing amazing results!", textBn: "ডা. রফির কাছ থেকে সিরামিক ব্রেসেস নিয়েছি। দারুণ ফলাফল!" },
   { name: 'Tanvir Islam', nameBn: 'তানভীর ইসলাম', treatment: 'Wisdom Tooth', treatmentBn: 'আক্কেল দাঁত', rating: 5, text: "Had all 4 wisdom teeth removed. Was very nervous but the surgery was smooth and recovery was quick.", textBn: "চারটি আক্কেল দাঁতই তুলেছি। সার্জারি মসৃণ ছিল এবং সেরে ওঠা দ্রুত হয়েছে।" },
 ];
 
 const services = [
   { icon: CircleDot, title: 'Dental Implants', titleBn: 'ডেন্টাল ইমপ্লান্ট', desc: 'Permanent, natural-looking tooth replacements with titanium implants.', descBn: 'টাইটানিয়াম ইমপ্লান্ট দিয়ে স্থায়ী দাঁত প্রতিস্থাপন।', link: '/services/dental-implants' },
-  { icon: Activity, title: 'Root Canal Therapy', titleBn: 'রুট ক্যানাল চিকিৎসা', desc: 'Save your natural tooth with modern, painless root canal treatment.', descBn: 'আধুনিক, ব্যথাহীন রুট ক্যানাল চিকিৎসা।', link: '/services/root-canal' },
-  { icon: GitBranch, title: 'Cosmetic Braces & Aligners', titleBn: 'কসমেটিক ব্রেসেস ও অ্যালাইনার', desc: 'Straighten your teeth discreetly with ceramic braces or clear aligners.', descBn: 'সিরামিক ব্রেসেস বা ক্লিয়ার অ্যালাইনার দিয়ে দাঁত সোজা করুন।', link: '/services/braces-aligners' },
-  { icon: Sparkles, title: 'Teeth Whitening', titleBn: 'দাঁত সাদাকরণ', desc: 'Professional ZOOM whitening to brighten your smile by up to 8 shades.', descBn: 'পেশাদার ZOOM হোয়াইটেনিং।', link: '/services/teeth-whitening' },
-  { icon: Zap, title: 'Laser Gum Surgery', titleBn: 'লেজার মাড়ি সার্জারি', desc: 'Minimally invasive laser treatment for gum disease and reshaping.', descBn: 'মাড়ির রোগের জন্য লেজার চিকিৎসা।', link: '/services/laser-gum-surgery' },
-  { icon: Scissors, title: 'Wisdom Tooth Extraction', titleBn: 'আক্কেল দাঁত তোলা', desc: 'Safe, efficient wisdom tooth removal by experienced oral surgeon.', descBn: 'অভিজ্ঞ সার্জন দ্বারা নিরাপদ আক্কেল দাঁত অপসারণ।', link: '/services/wisdom-tooth' },
+  { icon: Activity, title: 'Root Canal Therapy', titleBn: 'রুট ক্যানাল চিকিৎসা', desc: 'Save your natural tooth with modern, painless root canal treatment.', descBn: 'আধুনিক, ব্যথাহীন রুট ক্যানাল চিকিৎসা।', link: '/services/root-canal-treatment' },
+  { icon: GitBranch, title: 'Cosmetic Braces & Aligners', titleBn: 'কসমেটিক ব্রেসেস ও অ্যালাইনার', desc: 'Straighten your teeth discreetly with ceramic braces or clear aligners.', descBn: 'সিরামিক ব্রেসেস বা ক্লিয়ার অ্যালাইনার দিয়ে দাঁত সোজা করুন।', link: '/services/orthodontics-braces-aligners' },
+  { icon: Sparkles, title: 'Teeth Whitening', titleBn: 'দাঁত সাদাকরণ', desc: 'Whitening in the clinic, with the shade noted before and after.', descBn: 'ক্লিনিকেই দাঁত সাদাকরণ, আগে ও পরে শেড লিখে রাখা হয়।', link: '/services/cosmetic-dentistry' },
+  { icon: Zap, title: 'Laser Gum Surgery', titleBn: 'লেজার মাড়ি সার্জারি', desc: 'Minimally invasive laser treatment for gum disease and reshaping.', descBn: 'মাড়ির রোগের জন্য লেজার চিকিৎসা।', link: '/services/laser-dentistry' },
+  { icon: Scissors, title: 'Wisdom Tooth Extraction', titleBn: 'আক্কেল দাঁত তোলা', desc: 'Careful removal, with written advice for the days after.', descBn: 'যত্ন নিয়ে দাঁত তোলা, সাথে পরের দিনগুলোর লিখিত পরামর্শ।', link: '/services/oral-maxillofacial-surgery' },
 ];
 
 const whyChooseUs = [
   { icon: Monitor, title: 'State-of-the-Art Technology', titleBn: 'আধুনিকতম প্রযুক্তি', desc: 'Digital X-rays, 3D imaging, laser systems, and sterilized instruments.', descBn: 'ডিজিটাল এক্স-রে, ৩ডি ইমেজিং, লেজার সিস্টেম।' },
   { icon: Shield, title: 'Comfort First', titleBn: 'আরাম সবার আগে', desc: 'Numbing, breaks and a stop signal are agreed before a treatment starts.', descBn: 'চিকিৎসা শুরুর আগেই অবশ করা, বিরতি ও থামার সংকেত ঠিক করা হয়।' },
-  { icon: Heart, title: 'Affordable Premium Care', titleBn: 'সাশ্রয়ী প্রিমিয়াম যত্ন', desc: 'World-class treatments at prices that respect your budget.', descBn: 'বিশ্বমানের চিকিৎসা আপনার বাজেটের প্রতি সম্মান রেখে।' },
-];
-
-const youtubeVideos = [
-  { id: 'rmtp5V5VTLA', title: 'Root Canal Treatment (RCT)', titleBn: 'রুট ক্যানেল ট্রিটমেন্ট (RCT)', patient: 'YouTube' },
-  { id: 'uT2EOK6_7fc', title: 'Wisdom Tooth Removal', titleBn: 'আক্কেল দাঁত অপসারণ', patient: 'YouTube' },
-  { id: 'CRe5gC76KpU', title: 'Is Scaling Harmful for Teeth?', titleBn: 'স্কেলিং করলে দাঁতের ক্ষতি হবে কি না?', patient: 'YouTube' },
+  { icon: Heart, title: 'Clear Prices', titleBn: 'স্পষ্ট মূল্য', desc: 'Prices stand on the website, before you come.', descBn: 'আসার আগেই ওয়েবসাইটে মূল্য দেখা যায়।' },
 ];
 
 const steps = [
-  { icon: CalendarPlus, title: 'Book Online or Call', titleBn: 'অনলাইনে বুক বা কল করুন', desc: 'Schedule your visit online in 60 seconds or call us.', descBn: '৬০ সেকেন্ডে অনলাইনে ভিজিট নির্ধারণ করুন।' },
+  { icon: CalendarPlus, title: 'Book Online', titleBn: 'অনলাইনে বুক করুন', desc: 'Schedule your visit online in 60 seconds.', descBn: '৬০ সেকেন্ডে অনলাইনে ভিজিট নির্ধারণ করুন।' },
   { icon: ClipboardCheck, title: 'Arrive & Initial Exam', titleBn: 'আসুন এবং প্রাথমিক পরীক্ষা', desc: 'Our friendly team welcomes you for a thorough examination.', descBn: 'সম্পূর্ণ মৌখিক পরীক্ষার জন্য আপনাকে স্বাগত।' },
   { icon: FileText, title: 'Personalised Treatment Plan', titleBn: 'ব্যক্তিগত চিকিৎসা পরিকল্পনা', desc: 'Dr. Rafi creates a customised plan with transparent pricing.', descBn: 'ডা. রফি স্বচ্ছ মূল্য নির্ধারণে পরিকল্পনা তৈরি করেন।' },
   { icon: CheckCircle, title: 'Treatment & Follow-up', titleBn: 'চিকিৎসা এবং ফলো-আপ', desc: 'Expert treatment followed by attentive aftercare.', descBn: 'বিশেষজ্ঞ চিকিৎসার পরে মনোযোগী পরবর্তী যত্ন।' },
@@ -103,8 +97,8 @@ const scrollStorySections = [
     tag: { en: 'Latest Technology', bn: 'সর্বশেষ প্রযুক্তি' },
     title: { en: 'Digital Diagnostics for Accurate, Painless Results', bn: 'সঠিক, ব্যথাহীন ফলাফলের জন্য ডিজিটাল ডায়াগনস্টিকস' },
     description: {
-      en: 'We use 3D CBCT imaging, digital X-rays with 90% less radiation, and intraoral scanners that replace messy impressions. Our laser-assisted surgeries mean minimal bleeding, faster healing, and a dramatically more comfortable experience.',
-      bn: 'আমরা 3D CBCT ইমেজিং, ৯০% কম রেডিয়েশনে ডিজিটাল এক্স-রে এবং ইন্ট্রাওরাল স্ক্যানার ব্যবহার করি। লেজার-সহায়তা সার্জারি মানে ন্যূনতম রক্তপাত, দ্রুত নিরাময় এবং অনেক বেশি আরামদায়ক অভিজ্ঞতা।',
+      en: 'We use 3D CBCT imaging, digital X-rays with less radiation than film, and intraoral scanners that replace messy impressions. Our laser-assisted surgeries mean minimal bleeding, faster healing, and a dramatically more comfortable experience.',
+      bn: 'আমরা 3D CBCT ইমেজিং, ফিল্মের চেয়ে কম রেডিয়েশনে ডিজিটাল এক্স-রে এবং ইন্ট্রাওরাল স্ক্যানার ব্যবহার করি। লেজার-সহায়তা সার্জারি মানে ন্যূনতম রক্তপাত, দ্রুত নিরাময় এবং অনেক বেশি আরামদায়ক অভিজ্ঞতা।',
     },
     highlights: [
       { en: '3D CBCT Imaging', bn: '3D CBCT ইমেজিং' },
@@ -115,15 +109,15 @@ const scrollStorySections = [
   {
     icon: HeartPulse,
     tag: { en: 'Patient First', bn: 'রোগী প্রথম' },
-    title: { en: 'Affordable World-Class Care, Zero Compromises', bn: 'সাশ্রয়ী বিশ্বমানের যত্ন, শূন্য আপোষ' },
+    title: { en: 'Clear Prices, Nothing Hidden', bn: 'স্পষ্ট মূল্য, লুকানো কিছু নেই' },
     description: {
-      en: 'Premium dental treatments should not break the bank. We offer transparent pricing, interest-free installment plans, and the same materials used by top clinics worldwide — because your family deserves the best without financial stress.',
-      bn: 'প্রিমিয়াম ডেন্টাল চিকিৎসায় আর্থিক চাপ থাকা উচিত নয়। আমরা স্বচ্ছ মূল্য নির্ধারণ, সুদমুক্ত কিস্তি পরিকল্পনা এবং বিশ্বের শীর্ষ ক্লিনিকগুলোর মতো একই উপকরণ অফার করি।',
+      en: 'Prices stand on the website before you book. Larger treatments can be paid in parts, without interest.',
+      bn: 'বুকিংয়ের আগেই ওয়েবসাইটে মূল্য দেখা যায়। বড় চিকিৎসার খরচ সুদ ছাড়া কিস্তিতে দেওয়া যায়।',
     },
     highlights: [
       { en: 'Transparent Pricing', bn: 'স্বচ্ছ মূল্য' },
       { en: 'Interest-Free EMI', bn: 'সুদমুক্ত কিস্তি' },
-      { en: 'Premium Materials', bn: 'প্রিমিয়াম উপকরণ' },
+      { en: 'Plan in Writing', bn: 'লিখিত পরিকল্পনা' },
     ],
   },
 ];
@@ -245,7 +239,6 @@ const HomePage = () => {
   const stepsRef = useStaggerReveal({ stagger: 0.1 });
   const ctaBannerRef = useScrollReveal({ y: 40 });
   const newsletterRef = useScrollReveal({ y: 30 });
-  const videoGridRef = useStaggerReveal({ stagger: 0.1, y: 50 });
 
   /* ── Hero words ── */
   const heroWordsEn = ['Dental', 'Care,', 'Clearly', 'Explained'];
@@ -298,7 +291,7 @@ const HomePage = () => {
                 style={{ perspective: '800px' }}
               >
                 {heroWords.map((word, i) => (
-                  <span key={i} className="inline-block overflow-hidden mr-3">
+                  <span key={i} className="inline-block overflow-hidden mr-3 pt-[0.3em] -mt-[0.3em] pb-[0.2em] -mb-[0.2em]">
                     <span
                       className={`hero-word inline-block ${word === 'Clearly' || word === 'সহজ' ? 'text-teal' : ''}`}
                       style={{ willChange: 'transform, opacity' }}
@@ -377,7 +370,7 @@ const HomePage = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 text-white">
                     <p className="font-heading font-bold text-lg">{t({ en: 'Dr. Arman Hossain', bn: 'ডা. আরমান হোসেন' })}</p>
-                    <p className="text-white/80 text-sm">BDS, FCPS (OMS)</p>
+                    <p className="text-white/80 text-sm">{t({ en: 'Dental surgeon · sample profile', bn: 'ডেন্টাল সার্জন · নমুনা প্রোফাইল' })}</p>
                   </div>
                 </div>
 
@@ -701,7 +694,7 @@ const HomePage = () => {
       </section>
 
       {/* ═══════════════════════════════════════════
-          7. BEFORE / AFTER — Real Photos
+          7. BEFORE / AFTER — stock photos
           ═══════════════════════════════════════════ */}
       <section className="py-20 md:py-28 bg-offwhite">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -806,50 +799,6 @@ const HomePage = () => {
       </DarkSection>
 
       {/* ═══════════════════════════════════════════
-          7.5 YOUTUBE PATIENT REVIEWS
-          ═══════════════════════════════════════════ */}
-      <section className="py-20 md:py-28 bg-white">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            title="Treatments on Video"
-            titleBn="ভিডিওতে চিকিৎসা"
-            subtitle="Public videos from YouTube. They open in a new tab."
-            subtitleBn="ইউটিউবের সবার জন্য খোলা ভিডিও। নতুন ট্যাবে খোলে।"
-          />
-          <div ref={videoGridRef} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-            {youtubeVideos.map((video) => (
-              <TiltCard key={video.id} intensity={8} className="bg-offwhite rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl hover:shadow-teal/10 transition-all group">
-                <a
-                  href={`https://www.youtube.com/watch?v=${video.id}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block"
-                >
-                  <div className="relative aspect-video overflow-hidden">
-                    <div
-                      aria-hidden="true"
-                      className="w-full h-full bg-gradient-to-br from-navy via-navy to-teal group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-black/30 flex items-center justify-center group-hover:bg-black/20 transition-colors">
-                      <div className="w-16 h-16 rounded-full bg-red-600 flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform">
-                        <Play size={28} className="text-white ml-1" fill="white" />
-                      </div>
-                    </div>
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-heading font-bold text-navy text-sm leading-snug mb-1 line-clamp-2">
-                      {t({ en: video.title, bn: video.titleBn })}
-                    </h3>
-                    <p className="text-gray text-xs">{video.patient}</p>
-                  </div>
-                </a>
-              </TiltCard>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════
           8. CTA BANNER
           ═══════════════════════════════════════════ */}
       {/* Dental divider before CTA */}
@@ -904,7 +853,7 @@ const HomePage = () => {
               {t({ en: 'Get Dental Health Tips', bn: 'ডেন্টাল স্বাস্থ্য টিপস পান' })}
             </h2>
             <p className="text-gray text-sm md:text-base mb-8">
-              {t({ en: 'Join 2,000+ patients receiving monthly oral health tips from Dr. Arman.', bn: 'ডা. আরমানের কাছ থেকে মাসিক মৌখিক স্বাস্থ্য টিপস পাচ্ছেন ২,০০০+ রোগীদের সাথে যুক্ত হন।' })}
+              {t({ en: 'Monthly oral health tips from Dr. Arman.', bn: 'প্রতি মাসে ডা. আরমানের কাছ থেকে মুখ ও দাঁতের যত্নের পরামর্শ।' })}
             </p>
             <fieldset disabled aria-label="Form preview — real submissions disabled" onSubmit={handleSubmit(onNewsletterSubmit)} className="space-y-3">
               <div className="flex flex-col sm:flex-row gap-3">

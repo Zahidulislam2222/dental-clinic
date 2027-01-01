@@ -45,12 +45,12 @@ Every other setting has one owner file:
 
 | Command | Scope |
 |---|---|
-| `npm test` | Unit and regression tests: access policy, capacity model, backend release guard, robots rules, canonical origin |
+| `npm test` | Unit and regression tests: access policy, capacity model, backend release guard, robots rules, canonical origin, links inside the site, and no real contact, title or result in the sample content |
 | `npm run typecheck` | Strict TypeScript check of the runtime, policy and backend guard modules |
 | `npm run lint` | ESLint across the application, scripts and tests |
 | `npm run build` | Production bundle |
-| `npm run check` | All four of the above, in order; run before every commit |
-| `npm run test:browser` | Playwright: 20 static routes, the patient journey, disabled forms, network privacy and axe accessibility checks |
+| `npm run check` | All four of the above, plus `scripts/security-check.mjs`; run before every commit |
+| `npm run test:browser` | Playwright: 20 static routes, the patient journey, disabled forms, network privacy, page width on a phone, an uncut headline and axe accessibility checks |
 | `npm audit` | Dependency vulnerability check |
 | `node scripts/security-check.mjs` | Fails if credentials, private notes or key files are tracked |
 | `node scripts/capacity.mjs` | Prints the capacity model (arithmetic only, not a load test) |

@@ -19,7 +19,7 @@
     "lint": "eslint src scripts tests/automated vite.config.js eslint.config.js",
     "typecheck": "tsc -p tsconfig.json",
     "test:browser": "playwright test",
-    "check": "npm run test && npm run typecheck && npm run lint && npm run build"
+    "check": "npm run test && npm run typecheck && npm run lint && node scripts/security-check.mjs && npm run build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.101.1",

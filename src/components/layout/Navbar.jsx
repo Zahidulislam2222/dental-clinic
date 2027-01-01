@@ -2,9 +2,10 @@ import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Phone, Calendar, LogIn, User, Shield, ChevronDown } from 'lucide-react';
+import { Menu, X, Clock, Calendar, LogIn, User, Shield, ChevronDown } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { useAuth } from '../../context/AuthContext';
+import CONTACT from '../../config/contact';
 import { ANNOUNCEMENT_HEIGHT } from './AnnouncementBar';
 
 /* ── Consolidated Nav Structure ── */
@@ -332,20 +333,21 @@ const Navbar = () => {
 
                 {/* Actions */}
                 <div className="space-y-3">
-                  <a
-                    href="tel:+8801712345678"
+                  <Link
+                    to="/contact"
+                    onClick={() => setMobileOpen(false)}
                     className="flex items-center gap-3 px-4 py-3.5 bg-navy/5 rounded-xl text-navy font-medium"
                   >
                     <div className="w-9 h-9 rounded-full bg-teal/10 flex items-center justify-center shrink-0">
-                      <Phone size={16} className="text-teal" />
+                      <Clock size={16} className="text-teal" />
                     </div>
                     <div>
                       <span className="text-xs text-gray-500 block">
-                        {t({ en: 'Call Us', bn: 'কল করুন' })}
+                        {t({ en: 'Opening Hours', bn: 'সময়সূচী' })}
                       </span>
-                      <span className="text-sm font-semibold">+880 1712-345678</span>
+                      <span className="text-sm font-semibold">{t(CONTACT.hours)}</span>
                     </div>
-                  </a>
+                  </Link>
                   <Link
                     to="/appointment"
                     onClick={() => setMobileOpen(false)}

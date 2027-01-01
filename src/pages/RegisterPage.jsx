@@ -383,7 +383,7 @@ const RegisterPage = () => {
             id="reg-email"
             type="email"
             className={inputBase}
-            placeholder="your@email.com"
+            placeholder="name@example.com"
             {...register('email', {
               pattern: {
                 value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,

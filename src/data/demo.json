@@ -1,8 +1,18 @@
 {
   "title": "Explore a safer patient journey",
   "intro": "A sample patient workspace. Try appointment status, consent, access decisions and a structured export. All records are sample data; changes exist only in this tab and reset on refresh.",
-  "banner": "Independent build · Not a real dental practice · The doctor, reviews, prices and numbers are sample content · No real appointments or medical advice",
-  "intakeNotice": "Real submissions are disabled. Please do not enter personal, medical or payment information. Explore the sample patient journey instead.",
+  "banner": {
+    "en": "Independent build · Not a real dental practice, and not connected with any clinic of this name · The doctor, reviews, prices and numbers are sample content · No real appointments or medical advice",
+    "bn": "স্বাধীনভাবে তৈরি · এটি বাস্তব কোনো ডেন্টাল ক্লিনিক নয়, এই নামের কোনো ক্লিনিকের সাথে এর সম্পর্কও নেই · ডাক্তার, রিভিউ, মূল্য ও সংখ্যা সবই নমুনা · এখানে সত্যিকারের অ্যাপয়েন্টমেন্ট বা চিকিৎসা পরামর্শ দেওয়া হয় না"
+  },
+  "intakeNotice": {
+    "en": "Real submissions are disabled. Please do not enter personal, medical or payment information. Explore the sample patient journey instead.",
+    "bn": "এখানে কোনো তথ্য জমা নেওয়া হয় না। দয়া করে ব্যক্তিগত, চিকিৎসা বা পেমেন্টের তথ্য লিখবেন না। চাইলে নমুনা রোগীর ধাপগুলো ঘুরে দেখুন।"
+  },
+  "noticeLinks": {
+    "journey": {"en": "Explore sample patient journey", "bn": "নমুনা রোগীর ধাপগুলো দেখুন"},
+    "trust": {"en": "Privacy & engineering", "bn": "গোপনীয়তা ও প্রযুক্তি"}
+  },
   "roles": ["patient", "receptionist", "doctor", "admin"],
   "patient": {"id": "sample-patient-a", "name": "Sample Patient A", "birthDate": "1990-01-01"},
   "otherPatientId": "sample-patient-b",

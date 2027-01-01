@@ -19,12 +19,12 @@ const galleryItems = [
   { id: 4, category: 'procedures', label: 'Digital X-Ray Setup', labelBn: 'ডিজিটাল এক্স-রে সেটআপ', image: media.image6 },
   { id: 5, category: 'procedures', label: 'Implant Surgery', labelBn: 'ইমপ্লান্ট সার্জারি', image: media.image30 },
   { id: 6, category: 'procedures', label: 'Laser Treatment', labelBn: 'লেজার চিকিৎসা', image: media.image41 },
-  { id: 7, category: 'team', label: 'Dr. Arman Hossain', labelBn: 'ডা. আরমান হোসেন', image: media.image12 },
+  { id: 7, category: 'team', label: 'Dr. Arman Hossain', labelBn: 'ডা. আরমান হোসেন', image: media.image40 },
   { id: 8, category: 'team', label: 'Dental Team', labelBn: 'ডেন্টাল টিম', image: media.image12 },
   { id: 9, category: 'team', label: 'Support Staff', labelBn: 'সহায়তা কর্মী', image: media.image17 },
   { id: 10, category: 'before-after', label: 'Smile Makeover', labelBn: 'স্মাইল মেকওভার', image: media.image3 },
-  { id: 11, category: 'before-after', label: 'Teeth Whitening Result', labelBn: 'দাঁত সাদাকরণ ফলাফল', image: media.image37 },
-  { id: 12, category: 'before-after', label: 'Braces Transformation', labelBn: 'ব্রেসেস পরিবর্তন', image: media.image6 },
+  { id: 11, category: 'before-after', label: 'Teeth Whitening', labelBn: 'দাঁত সাদাকরণ', image: media.image37 },
+  { id: 12, category: 'before-after', label: 'Braces', labelBn: 'ব্রেসেস', image: media.image6 },
 ];
 
 const categories = [
@@ -145,7 +145,7 @@ const GalleryPage = () => {
         </title>
         <meta
           name="description"
-          content="Explore our modern dental clinic, treatment rooms, advanced equipment, and team at Everyday Dental Surgery, Rangpur."
+          content="How a dental clinic can show its rooms, treatments and team. The pictures are stock photos."
         />
         <meta property="og:title" content="Clinic Gallery | Everyday Dental Surgery" />
       </Helmet>
@@ -177,8 +177,8 @@ const GalleryPage = () => {
             className="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto"
           >
             {t({
-              en: 'Take a virtual tour of our modern dental facility and meet the team',
-              bn: 'আমাদের আধুনিক ডেন্টাল সুবিধার ভার্চুয়াল ট্যুর নিন এবং টিমের সাথে পরিচিত হন',
+              en: 'How a clinic can show its rooms, treatments and team. The pictures are stock photos.',
+              bn: 'একটি ক্লিনিক তার কক্ষ, চিকিৎসা ও টিম যেভাবে দেখাতে পারে। ছবিগুলো স্টক ফটো।',
             })}
           </motion.p>
           <motion.div

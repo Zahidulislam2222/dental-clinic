@@ -27,11 +27,10 @@ import { conferences, continuingEducation } from '../data/conferences';
 /* ------------------------------------------------------------------ */
 
 const badgeColors = {
-  Implantology: 'bg-teal/10 text-teal',
-  'Digital Dentistry': 'bg-blue-500/10 text-blue-500',
-  Speaker: 'bg-gold/10 text-gold',
+  Implants: 'bg-teal/10 text-teal',
+  Digital: 'bg-blue-500/10 text-blue-500',
+  'Root canal': 'bg-gold/10 text-gold',
   Surgery: 'bg-red-500/10 text-red-500',
-  'UCLA Certified': 'bg-purple-500/10 text-purple-500',
   Aesthetics: 'bg-pink-500/10 text-pink-500',
   Management: 'bg-orange-500/10 text-orange-500',
 };
@@ -66,8 +65,8 @@ const ConferencesPage = () => {
         <meta
           name="description"
           content={t({
-            en: 'Dr. Arman Hossain (Rafi) — conferences, international training, and continuing education in implant dentistry, oral surgery, and digital dentistry. UCLA gIDE certified.',
-            bn: 'ডা. আরমান হোসেন (রফি) — ইমপ্লান্ট ডেন্টিস্ট্রি, ওরাল সার্জারি এবং ডিজিটাল ডেন্টিস্ট্রিতে সম্মেলন, আন্তর্জাতিক প্রশিক্ষণ এবং অবিরত শিক্ষা।',
+            en: 'How a dental clinic can show the courses and conferences of its doctor. The entries on this page are samples.',
+            bn: 'একটি ডেন্টাল ক্লিনিক তার ডাক্তারের কোর্স ও সম্মেলন যেভাবে দেখাতে পারে। এই পাতার তথ্য নমুনা।',
           })}
         />
       </Helmet>
@@ -91,8 +90,8 @@ const ConferencesPage = () => {
           </h1>
           <p className="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto">
             {t({
-              en: 'Dr. Rafi stays at the forefront of dentistry through international conferences, hands-on workshops, and continuous professional development across the globe.',
-              bn: 'ডা. রফি আন্তর্জাতিক সম্মেলন, হ্যান্ডস-অন ওয়ার্কশপ এবং বিশ্বব্যাপী অবিরত পেশাদার উন্নয়নের মাধ্যমে দন্তচিকিৎসার সর্বাগ্রে থাকেন।',
+              en: 'How a clinic can show the courses, workshops and conferences its doctor attends. The entries on this page are samples.',
+              bn: 'একজন ডাক্তার যেসব কোর্স, ওয়ার্কশপ ও সম্মেলনে যান, ক্লিনিক তা যেভাবে দেখাতে পারে। এই পাতার তথ্য নমুনা।',
             })}
           </p>
         </div>
@@ -104,8 +103,8 @@ const ConferencesPage = () => {
           <SectionHeading
             title="Conference & Workshop History"
             titleBn="সম্মেলন ও ওয়ার্কশপের ইতিহাস"
-            subtitle="International exposure across USA, Japan, Thailand, Singapore, India & Bangladesh"
-            subtitleBn="যুক্তরাষ্ট্র, জাপান, থাইল্যান্ড, সিঙ্গাপুর, ভারত ও বাংলাদেশে আন্তর্জাতিক অভিজ্ঞতা"
+            subtitle="Sample entries. A clinic lists its own courses and talks here."
+            subtitleBn="নমুনা তথ্য। ক্লিনিক এখানে নিজের কোর্স ও আলোচনার কথা লিখবে।"
           />
 
           <div className="relative max-w-4xl mx-auto">
@@ -139,7 +138,7 @@ const ConferencesPage = () => {
                           {conf.year}
                         </span>
                         <span className={`inline-block text-xs font-semibold px-3 py-1 rounded-full ${badgeColors[conf.badge] || 'bg-gray-100 text-gray-600'}`}>
-                          {conf.badge}
+                          {t({ en: conf.badge, bn: conf.badgeBn })}
                         </span>
                       </div>
                       <h3 className="font-heading text-lg font-bold text-navy mb-1">{t(conf.title)}</h3>
@@ -163,8 +162,8 @@ const ConferencesPage = () => {
           <SectionHeading
             title="Continuing Education"
             titleBn="অবিরত শিক্ষা"
-            subtitle="500+ hours of specialized training across key disciplines"
-            subtitleBn="মূল বিষয়গুলোতে ৫০০+ ঘণ্টার বিশেষায়িত প্রশিক্ষণ"
+            subtitle="The subjects a doctor keeps learning"
+            subtitleBn="যে বিষয়গুলো একজন ডাক্তার নিয়মিত শেখেন"
           />
 
           <div ref={ceRef} className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-6 max-w-5xl mx-auto">
@@ -174,12 +173,9 @@ const ConferencesPage = () => {
                 intensity={10}
                 className="bg-offwhite rounded-2xl p-5 md:p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg hover:border-teal/20 transition-all"
               >
-                <div className="text-2xl md:text-3xl font-heading font-bold text-teal mb-1">
-                  {ce.hours}
-                </div>
-                <div className="text-xs text-gray mb-2">{t({ en: 'hours', bn: 'ঘণ্টা' })}</div>
+                <GraduationCap size={28} className="text-teal mx-auto mb-3" />
                 <h4 className="font-heading font-semibold text-navy text-sm mb-1">{t(ce.title)}</h4>
-                <p className="text-gray text-xs">{ce.provider}</p>
+                <p className="text-gray text-xs">{t(ce.desc)}</p>
               </TiltCard>
             ))}
           </div>
@@ -197,19 +193,19 @@ const ConferencesPage = () => {
         <div className="container mx-auto px-4 text-center relative z-10">
           <div ref={ctaRef}>
             <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
-              {t({ en: 'Experience World-Class Expertise', bn: 'বিশ্বমানের দক্ষতা অনুভব করুন' })}
+              {t({ en: 'Questions About a Treatment?', bn: 'কোনো চিকিৎসা নিয়ে প্রশ্ন আছে?' })}
             </h2>
             <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">
               {t({
-                en: 'With training from UCLA, OSSTEM, and top global institutions, Dr. Rafi brings international standards to every procedure.',
-                bn: 'UCLA, OSSTEM এবং শীর্ষ বৈশ্বিক প্রতিষ্ঠান থেকে প্রশিক্ষণ নিয়ে, ডা. রফি প্রতিটি পদ্ধতিতে আন্তর্জাতিক মান নিয়ে আসেন।',
+                en: 'Each treatment page shows what happens, how long it takes and what it costs.',
+                bn: 'প্রতিটি চিকিৎসার পাতায় কী হয়, কত সময় লাগে আর কত খরচ হয়, তা দেখানো আছে।',
               })}
             </p>
             <MagneticButton
-              to="/appointment"
+              to="/services"
               className="bg-white text-teal font-heading font-semibold rounded-xl px-8 py-4 text-lg shadow-lg hover:bg-gray-50 transition-colors inline-flex items-center gap-2"
             >
-              {t({ en: 'Book Appointment', bn: 'অ্যাপয়েন্টমেন্ট বুক করুন' })}
+              {t({ en: 'See the Treatments', bn: 'চিকিৎসাগুলো দেখুন' })}
               <ArrowRight size={20} />
             </MagneticButton>
           </div>

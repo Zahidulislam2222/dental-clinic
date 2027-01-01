@@ -6,7 +6,7 @@ A bilingual (English / বাংলা) dental clinic website and patient platfo
 
 ![Everyday Dental Surgery home page](docs/assets/home.png)
 
-> **Independent build.** Everyday Dental Surgery is not a real practice. Its clinicians, prices, reviews and contact details are sample content, and the site does not accept real appointments, patient data or payments. See [Project status](#project-status).
+> **Independent build.** Everyday Dental Surgery is not a real practice and is not connected with any clinic of the same name. Its clinicians, prices, reviews and contact details are sample content, and the site does not accept real appointments, patient data or payments. See [Project status](#project-status).
 
 ## Highlights
 
@@ -49,7 +49,7 @@ npm run dev        # http://localhost:3000
 | Command | What it does |
 |---|---|
 | `npm run dev` | Start the development server |
-| `npm run check` | Run unit tests, type check, lint and production build |
+| `npm run check` | Run unit tests, type check, lint, the check for private material and the production build |
 | `npm run preview` | Serve the production build at http://localhost:4173 |
 | `npm run test:browser` | Run the Playwright suite against the running preview |
 | `node scripts/security-check.mjs` | Fail if private files are tracked by Git |

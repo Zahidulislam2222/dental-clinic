@@ -195,7 +195,7 @@ export function buildAppointmentResource(appointment) {
 
   if (booking_mode) {
     resource.extension = [{
-      url: 'https://everyday-dental-surgery.com/fhir/booking-mode',
+      url: 'https://clinic.example/fhir/booking-mode',
       valueString: booking_mode,
     }];
   }

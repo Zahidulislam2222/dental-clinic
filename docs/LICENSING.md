@@ -27,7 +27,7 @@ Stock photos come from [Unsplash](https://unsplash.com) under the [Unsplash Lice
 | [photo-1606761568499-6d2451b23c66](https://images.unsplash.com/photo-1606761568499-6d2451b23c66) | `d791dd5bc1e5cc49.jpg` |
 | [photo-1606811971618-4486d14f3f99](https://images.unsplash.com/photo-1606811971618-4486d14f3f99) | `d0e6fea3cbf5fd5e.jpg`, `94e7e01fa3658a89.jpg`, `1f77d2e527bc2ac0.jpg` |
 | [photo-1609840114035-3c981b782dfe](https://images.unsplash.com/photo-1609840114035-3c981b782dfe) | `45fe3a3a29799c51.jpg`, `52310a3b8fd08874.jpg`, `0436a7c169ffbd89.jpg` |
-| [photo-1612349317150-e413f6a5b16d](https://images.unsplash.com/photo-1612349317150-e413f6a5b16d) | `3ac5e92865ff0cab.jpg`, `53c174c599723c3e.jpg`, `9fa31a8db13d534b.jpg`, `4c951a0dcbbc593e.jpg` |
+| [photo-1612349317150-e413f6a5b16d](https://images.unsplash.com/photo-1612349317150-e413f6a5b16d) | `3ac5e92865ff0cab.jpg`, `53c174c599723c3e.jpg`, `9fa31a8db13d534b.jpg`, `4c951a0dcbbc593e.jpg`, `public/images/doctor-hero.webp` |
 | [photo-1628177142898-93e36e4e3a50](https://images.unsplash.com/photo-1628177142898-93e36e4e3a50) | `5e7d73c6dfd3f320.jpg`, `cf4a10d2ab85ca17.jpg`, `8e05e7b393d11a9c.jpg` |
 | [photo-1629909613654-28e377c37b09](https://images.unsplash.com/photo-1629909613654-28e377c37b09) | `f26cc22edf28c689.jpg`, `bfc9b73cb6995454.jpg`, `4f3a59457e8a132d.jpg` |
 
