@@ -42,7 +42,7 @@ const Footer = () => {
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
-              {t({ en: 'Dental care explained in English and Bangla: what happens, how long it takes and what it costs.', bn: 'দাঁতের চিকিৎসা, বাংলা ও ইংরেজিতে: কী হয়, কত সময় লাগে আর কত খরচ।' })}
+              {t({ en: 'Dental care explained in English and Bangla: treatments, prices and booking.', bn: 'দাঁতের চিকিৎসা, বাংলা ও ইংরেজিতে: কী কী চিকিৎসা, কত খরচ, কীভাবে বুকিং।' })}
             </p>
           </div>
 

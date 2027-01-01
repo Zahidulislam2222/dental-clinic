@@ -9,6 +9,7 @@ Notable changes to this project. Releases are identified by date.
 - The site no longer shows anything that could reach or describe a real person or business: phone, chat, mailbox and profile links, outside videos and the map search are gone. Hours, address and sample contacts have one owner, `src/config/contact.js`.
 - The doctor, course and community pages are plain sample pages. They name no institution, event, certificate or result.
 - The notice on every page follows the language of the page.
+- The site says what its treatment pages hold: a page for every treatment, steps and healing times for root canals, implants and braces, and a price list for the usual treatments.
 
 ### Fixed
 
@@ -19,8 +20,8 @@ Notable changes to this project. Releases are identified by date.
 ### Added
 
 - `tests/automated/contacts.test.js`: no contact, outside link, doctor name, real title or invented result in the pages, in either language.
-- `tests/automated/links.test.js`: every link inside the site leads to a page that exists.
-- Browser tests for the headline, the page width on a phone and links that open a phone, a chat or a mailbox.
+- `tests/automated/links.test.js`: every link inside the site leads to a page that exists, also links that a list builds from its entries.
+- Browser tests for the headline, for the width and for words cut at the side on a phone (22 pages, both languages), and for links that open a phone, a chat or a mailbox.
 
 ## 2026-12-31
 

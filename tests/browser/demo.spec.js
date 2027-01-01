@@ -51,12 +51,28 @@ for(const language of ['en','bn']) test(`headline ${language}: no letter is cut 
  });
  await expect.poll(cut).toEqual([]);
 });
-test('no page is wider than a phone, also while cards wait to slide in',async({page})=>{
+// Words that stand outside the phone screen once every card has slid in. Only what a finger can scroll sideways is left out.
+const cutWords=()=>[...document.querySelectorAll('main *')].filter(element=>{
+ if(![...element.childNodes].some(node=>node.nodeType===3&&node.textContent.trim())||element.closest('[aria-hidden=true],svg'))return false;
+ for(let parent=element;parent&&parent.tagName!=='MAIN';parent=parent.parentElement)if(/auto|scroll/.test(getComputedStyle(parent).overflowX))return false;
+ const words=document.createRange();words.selectNodeContents(element);const box=words.getBoundingClientRect();
+ return box.width>0&&(box.right>innerWidth+1||box.left<-1);
+}).map(element=>element.textContent.trim().slice(0,40));
+for(const language of ['en','bn']) test(`phone, ${language}: no page is wider than the screen and no word is cut at the side`,async({page})=>{
+ test.setTimeout(180_000);
+ await page.addInitScript(value=>localStorage.setItem('eds-language',value),language);
  await page.setViewportSize({width:390,height:844});
- for(const route of ['/','/about','/conferences','/contact','/community','/appointment']){
-  await page.goto(route);await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();await page.waitForTimeout(700);
-  expect(await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth),route).toBeLessThanOrEqual(0);
+ const width=()=>page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
+ for(const route of [...paths,'/services/dental-implants','/blog/clear-aligners-vs-metal-braces']){
+  await page.goto(route);await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();await page.waitForTimeout(300);
+  expect(await width(),`${route}, cards still waiting`).toBeLessThanOrEqual(0);
+  await page.evaluate(async()=>{for(let y=0;y<document.documentElement.scrollHeight;y+=500){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,60));}});
+  await page.waitForTimeout(900);
+  expect(await width(),route).toBeLessThanOrEqual(0);expect(await page.evaluate(cutWords),route).toEqual([]);
  }
+ // The search above must be able to find something: push one heading out of the screen.
+ await page.getByRole('main').getByRole('heading').first().evaluate(heading=>{heading.style.transform='translateX(200px)';});
+ await expect.poll(async()=>(await page.evaluate(cutWords)).length).toBeGreaterThan(0);
 });
 test('protected routes do not open a clinical portal',async({page})=>{
  await page.goto('/admin');await expect(page).toHaveURL(/\/login$/);

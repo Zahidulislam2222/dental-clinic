@@ -24,10 +24,10 @@ const mailAddress = /[\w.+-]+@((?:[\w-]+\.)+(?!(?:png|jpe?g|webp|svg|gif)\b)[a-z
 const reservedDomain = /(?:^|\.)(?:example\.(?:com|org|net)|example|invalid|test)$/;
 const doctorName = /(?:\bDr\.?|ডা\.|ডাঃ|ড\.)\s*([A-Z\u0980-\u09ff][\w\u0980-\u09ff]*)/g;
 
-// Results of a practice that does not exist: "500+ patients", a counter "500+", "#1", "98% success".
-const inventedResult = /\d[\d,]*\+\s*(?:[a-z]+\s+)?(?:patients|people|smiles|clients|surgeries|schools|interns|residents|cases|units|reviews|checkups|hours)\b|\d[\d,]*\+\s*(?:রোগী|মানুষ|সার্জারি|স্কুল|ইন্টার্ন|বাসিন্দা|কেস|ইউনিট|সফল|ঘণ্টা)|#1 (?:in|dent)|most trusted|4\.9\s*\/\s*5|performed (?:hundreds|thousands)|(?:hundreds|thousands) of patients|['"`>]\s*\d[\d,]*\+\s*['"`<]|\d%\+? success|success rate of|\d%\+?\s*সাফল্যের হার|সাফল্যের হার[^।<'"]{0,20}\d/i;
+// Results of a practice that does not exist: "500+ patients", "15+ years", a counter "500+", "#1", "98% success".
+const inventedResult = /\d[\d,]*\+\s*(?:[a-z]+\s+)?(?:patients|people|smiles|clients|surgeries|schools|interns|residents|cases|units|reviews|checkups|hours|years)\b|years of experience|\d[\d,]*\+\s*(?:রোগী|মানুষ|সার্জারি|স্কুল|ইন্টার্ন|বাসিন্দা|কেস|ইউনিট|সফল|ঘণ্টা|বছর)|বছরের অভিজ্ঞতা|#1 (?:in|dent)|most trusted|4\.9\s*\/\s*5|performed (?:hundreds|thousands)|(?:hundreds|thousands) of patients|['"`>]\s*\d[\d,]*\+\s*['"`<]|\d%\+? success|success rate of|\d%\+?\s*সাফল্যের হার|সাফল্যের হার[^।<'"]{0,20}\d/i;
 // Titles and courses that only a real person can hold.
-const realTitle = /\b(?:UCLA|OSSTEM|FCPS|MFDS|BCPS|AOCMF|AALZ|Ivoclar|Six Sigma|D-Prostho|BDS|MPH|(?:Bachelor|Master) of)\b|সিক্স সিগমা|(?:ব্যাচেলর|মাস্টার) অব/i;
+const realTitle = /\b(?:UCLA|OSSTEM|FCPS|MFDS|BCPS|AOCMF|AALZ|Ivoclar|Six Sigma|D-Prostho|BDS|MDS|DDS|DMD|MBBS|MSc|PhD|MPH|MRCS|FRCS|(?:Bachelor|Master) of)\b|সিক্স সিগমা|বিডিএস|এমডিএস|এমবিবিএস|এফসিপিএস|পিএইচডি|(?:ব্যাচেলর|মাস্টার) অব/i;
 
 const files = [
   'index.html',
@@ -43,6 +43,11 @@ const holdsNumber = (text) => phoneNumbers.some((pattern) => pattern.test(latinD
 test('the search finds a phone number in every usual form, and nothing else', () => {
   for (const text of ['+880 1712-345678', '8801712345678', '0171-2345678', '01712 345 678', '01712–345678', '+৮৮০ ১৭১২-৩৪৫৬৭৮', '02-55012345', '+1 514 555 0142']) assert.ok(holdsNumber(text), text);
   for (const text of [CONTACT.phone.en, CONTACT.phone.bn, '01XXX-XXXXXX', '2026-01-08', '0 20px 60px -15px', '৳6,000-৳10,000']) assert.ok(!holdsNumber(text), text);
+});
+test('the search knows results and titles in both languages, and leaves plain texts alone', () => {
+  for (const text of ['500+ happy patients', '15+ years', '১৫+ বছর', '১২ বছরের অভিজ্ঞতা', '#1 in Dhaka', '98% success']) assert.match(latinDigits(text), inventedResult);
+  for (const text of ['BDS, MDS', 'PhD', 'FCPS', 'বিডিএস', 'এফসিপিএস']) assert.match(text, realTitle);
+  for (const text of ['Treatment takes 6 months to 2 years', 'for many years', '৬ মাস থেকে ২ বছর', '3-6 months']) assert.doesNotMatch(latinDigits(text), inventedResult);
 });
 test('no page claims results of a practice that does not exist', () => {
   for (const file of files) {

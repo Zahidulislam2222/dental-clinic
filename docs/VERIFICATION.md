@@ -6,13 +6,13 @@ This report records the checks run against each release and what they cover. Com
 
 | Check | Result |
 |---|---|
-| Unit and regression tests (`npm test`) | 24 of 24 passing |
+| Unit and regression tests (`npm test`) | 26 of 26 passing |
 | Type check, lint, production build, check for private material | Passing |
-| Browser tests (Playwright) | 27 of 27 passing against the local preview and the public site |
+| Browser tests (Playwright) | 28 of 28 passing against the local preview and the public site |
 | Reading the public site | 41 pages in English and Bangla: the site notice on every page, 41 links inside the site lead to existing pages, no script errors, no missing files |
 | Files on the server | 138 of 138 identical to the build |
 | New tests against the previous version | They fail on each of the files they were written for |
-| Independent review | Three rounds, ship with fixes; all findings addressed before publication |
+| Independent review | Five rounds; the fourth, after publication, found a promise the treatment pages did not keep. Reworded; the last verdict is ship and its small points are addressed |
 
 Known and open: older contrast faults on the marketing pages, and five buttons without a name on the home page. The axe checks in the browser suite cover the patient journey and trust pages only.
 

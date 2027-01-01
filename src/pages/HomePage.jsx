@@ -81,13 +81,13 @@ const scrollStorySections = [
   {
     icon: Stethoscope,
     tag: { en: 'Precision Care', bn: 'নির্ভুল যত্ন' },
-    title: { en: 'Every Treatment Explained Step by Step', bn: 'প্রতিটি চিকিৎসা ধাপে ধাপে বোঝানো' },
+    title: { en: 'Treatments Explained in Plain Words', bn: 'সহজ ভাষায় চিকিৎসার কথা' },
     description: {
-      en: 'Each treatment page shows what happens, how long it takes and what it costs, from the first visit to the last check. Nothing has to be asked twice on the phone.',
-      bn: 'প্রতিটি চিকিৎসার পাতায় প্রথম ভিজিট থেকে শেষ চেকআপ পর্যন্ত কী হয়, কত সময় লাগে আর কত খরচ হয়, সব লেখা আছে।',
+      en: 'The treatment pages say what is done. Root canals, implants and braces are shown step by step, with the healing time. The price list says what the usual treatments cost.',
+      bn: 'চিকিৎসার পাতাগুলোতে লেখা আছে কী করা হয়। রুট ক্যানাল, ইমপ্লান্ট ও ব্রেসেস ধাপে ধাপে দেখানো হয়েছে, সেরে উঠতে কত সময় লাগে তাও লেখা আছে। সাধারণ চিকিৎসাগুলোর খরচ আছে মূল্যতালিকায়।',
     },
     highlights: [
-      { en: 'What Happens and When', bn: 'কখন কী হবে' },
+      { en: 'English and Bangla', bn: 'বাংলা ও ইংরেজি' },
       { en: 'Cost Before You Book', bn: 'বুকিংয়ের আগে খরচ' },
       { en: 'Aftercare in Writing', bn: 'লিখিত পরবর্তী যত্ন' },
     ],
@@ -249,9 +249,9 @@ const HomePage = () => {
     <PageTransition>
       <Helmet>
         <title>Everyday Dental Surgery & Implant Center | Dr. Arman Hossain — Dhaka</title>
-        <meta name="description" content="Implants, root canals, braces and whitening, explained step by step in English and Bangla, with prices shown before booking. Sample clinic site." />
+        <meta name="description" content="Implants, root canals and braces explained step by step in English and Bangla, with a price list for the usual treatments. Sample clinic site." />
         <meta property="og:title" content="Everyday Dental Surgery & Implant Center | Dr. Arman Hossain" />
-        <meta property="og:description" content="Implants, root canals, braces and whitening, explained step by step in English and Bangla, with prices shown before booking." />
+        <meta property="og:description" content="Implants, root canals and braces explained step by step in English and Bangla, with a price list for the usual treatments." />
         <meta property="og:type" content="website" />
       </Helmet>
       {/* ═══════════════════════════════════════════
@@ -305,8 +305,8 @@ const HomePage = () => {
               {/* Subtitle */}
               <p ref={heroSubRef} className="text-gray text-lg md:text-xl mb-10 max-w-lg leading-relaxed">
                 {t({
-                  en: 'See what happens in each treatment, how long it takes and what it costs, before you book.',
-                  bn: 'প্রতিটি চিকিৎসায় কী হয়, কত সময় লাগে আর কত খরচ হয়, বুকিংয়ের আগেই দেখুন।',
+                  en: 'See the treatments and what they cost, before you book.',
+                  bn: 'কী কী চিকিৎসা আছে আর কত খরচ হয়, বুকিংয়ের আগেই দেখে নিন।',
                 })}
               </p>
 
@@ -423,7 +423,7 @@ const HomePage = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
             {[
-              { end: 14, suffix: '', label: t({ en: 'Treatments Explained', bn: 'চিকিৎসার ব্যাখ্যা' }), icon: Stethoscope },
+              { end: 14, suffix: '', label: t({ en: 'Treatment Pages', bn: 'চিকিৎসার পাতা' }), icon: Stethoscope },
               { end: 26, suffix: '', label: t({ en: 'Prices Listed', bn: 'মূল্য তালিকায়' }), icon: FileText },
               { end: 14, suffix: '', label: t({ en: 'Questions Answered', bn: 'প্রশ্নের উত্তর' }), icon: CheckCircle },
               { end: 2, suffix: '', label: t({ en: 'Languages', bn: 'ভাষা' }), icon: Globe },

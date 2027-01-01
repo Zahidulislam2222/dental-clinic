@@ -197,8 +197,8 @@ const ConferencesPage = () => {
             </h2>
             <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">
               {t({
-                en: 'Each treatment page shows what happens, how long it takes and what it costs.',
-                bn: 'প্রতিটি চিকিৎসার পাতায় কী হয়, কত সময় লাগে আর কত খরচ হয়, তা দেখানো আছে।',
+                en: 'The treatment pages say what is done, and the price list says what the usual treatments cost.',
+                bn: 'চিকিৎসার পাতাগুলোতে লেখা আছে কী করা হয়, আর সাধারণ চিকিৎসাগুলোর খরচ আছে মূল্যতালিকায়।',
               })}
             </p>
             <MagneticButton
